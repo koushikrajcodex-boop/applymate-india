@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-29T11:06:21.222Z",
+  "generatedAt": "2026-11-30T12:27:26.516Z",
   "mode": "tracker",
   "collection": "scholarships",
-  "checked": 914,
+  "checked": 918,
   "active": 46,
   "promoted": 0,
   "expired": 0,
-  "needsReview": 914,
+  "needsReview": 918,
   "failed": 0,
   "autoPromoteDrafts": true,
   "autoPublishThreshold": 85,
-  "explainer": "AI tracker checked 914 scholarship record(s), promoted 0, expired 0, flagged 914 for review, failed 0.",
+  "explainer": "AI tracker checked 918 scholarship record(s), promoted 0, expired 0, flagged 918 for review, failed 0.",
   "actions": [
     {
       "id": "03dA3PVA7PjzR7cuqcRT",
@@ -763,6 +763,16 @@
       "deadlineDate": "2099-12-31"
     },
     {
+      "id": "auto_116lmhd",
+      "name": "Grilled Steak with Greek Corn Salad Recipe - Food Network",
+      "action": "flag",
+      "statusBefore": "draft",
+      "statusAfter": "draft",
+      "reason": "missing trusted source URL/source name; missing real deadline date; AI confidence below 85%",
+      "aiConfidence": 34,
+      "deadlineDate": "2099-12-31"
+    },
+    {
       "id": "auto_11ajjzg",
       "name": "![Image 6: ePass",
       "action": "flag",
@@ -995,16 +1005,6 @@
     {
       "id": "auto_13nb95r",
       "name": "**StudentVUE** - Phoenix Union High School District",
-      "action": "flag",
-      "statusBefore": "draft",
-      "statusAfter": "draft",
-      "reason": "missing trusted source URL/source name; missing real deadline date; AI confidence below 85%",
-      "aiConfidence": 42,
-      "deadlineDate": "2099-12-31"
-    },
-    {
-      "id": "auto_13van45",
-      "name": "Graduate School Grants",
       "action": "flag",
       "statusBefore": "draft",
       "statusAfter": "draft",
