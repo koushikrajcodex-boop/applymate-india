@@ -1,61 +1,24 @@
 {
-  "generatedAt": "2026-11-30T12:22:23.368Z",
+  "generatedAt": "2026-12-01T19:56:15.251Z",
   "mode": "import",
   "importMode": "auto_active",
   "sourcePack": "all",
   "sourcePackLabel": "All Packs",
   "collection": "scholarships",
-  "added": 4,
-  "updated": 28,
+  "added": 0,
+  "updated": 17,
   "skipped": 0,
   "failed": 0,
   "activeCandidates": 0,
-  "draftCandidates": 32,
+  "draftCandidates": 17,
   "autoPublishThreshold": 85,
   "secretStatus": {
     "firebaseServiceAccount": "present",
     "firebaseProjectId": "using-service-account-project"
   },
-  "explainer": "Import finished. Added 4, refreshed 28, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 32.",
-  "feedGeneratedAt": "2026-11-30T12:21:54.258Z",
-  "imported": [
-    {
-      "id": "auto_83679h",
-      "name": "Additional fees: Creating and syncing with channels",
-      "link": "https://www.bing.com/ck/a?!&&p=0e7706f1a080e9d473ba586a46a231fe5355e17d1d902482d45395960cc13463JmltdHM9MTc5NTk5NjgwMA&ptn=3&ver=2&hsh=4&fclid=390f82b3-fa71-63d2-2fce-9a92fb2c625e&u=a1aHR0cHM6Ly9oZWxwLmd1ZXN0eS5jb20vaGMvZW4tZ2IvYXJ0aWNsZXMvMjY1NzE5NzU0MDU5ODEtQWRkaXRpb25hbC1mZWVzLUNyZWF0aW5nLWFuZC1zeW5jaW5nLXdpdGgtY2hhbm5lbHM&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 42,
-      "sourceTrust": "review"
-    },
-    {
-      "id": "auto_1r3fg8q",
-      "name": "**H**&**M** - Choose Your Region",
-      "link": "https://www.bing.com/ck/a?!&&p=b2c7782d4e962012adefce7b813e6f3b2f132e782dd3209391d925e716b83423JmltdHM9MTc5NTk5NjgwMA&ptn=3&ver=2&hsh=4&fclid=0ebe6393-2319-694b-33f2-7bb2222068e4&u=a1aHR0cHM6Ly93d3cuaG0uY29tLw&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 42,
-      "sourceTrust": "review"
-    },
-    {
-      "id": "auto_17saciy",
-      "name": "Armory | 3D Game Engine",
-      "link": "https://www.bing.com/ck/a?!&&p=6df0a00366d6cf28f5668379f92349df9f6741c3709715b9e20adaafbc2ea525JmltdHM9MTc5NTk5NjgwMA&ptn=3&ver=2&hsh=4&fclid=342758ca-59cd-6ab3-0051-40eb583a6b2f&u=a1aHR0cHM6Ly9hcm1vdXJ5M2QuZ2l0aHViLmlvL2Rvd25sb2Fk&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 42,
-      "sourceTrust": "review"
-    },
-    {
-      "id": "auto_116lmhd",
-      "name": "Grilled Steak with Greek Corn Salad Recipe - Food Network",
-      "link": "https://www.bing.com/ck/a?!&&p=4540f48e04b08ad906b181a38ab0b9f75dda9e2b25aa797d6805a7a846c04766JmltdHM9MTc5NTk5NjgwMA&ptn=3&ver=2&hsh=4&fclid=1e4b8a38-5564-6a90-2a78-9219545d6b29&u=a1aHR0cHM6Ly93d3cuZm9vZG5ldHdvcmsuY29tL3JlY2lwZXMvZm9vZC1uZXR3b3JrLWtpdGNoZW4vZ3JpbGxlZC1zdGVhay13aXRoLWdyZWVrLWNvcm4tc2FsYWQtMzU2MjAxOQ&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 34,
-      "sourceTrust": "review"
-    }
-  ],
+  "explainer": "Import finished. Added 0, refreshed 17, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 17.",
+  "feedGeneratedAt": "2026-12-01T19:56:00.920Z",
+  "imported": [],
   "updatedRecords": [
     {
       "id": "FP3ZGiBR81mtoXNttDEy",
@@ -192,94 +155,6 @@
       "status": "draft",
       "reason": "same_url_already_exists",
       "aiConfidence": 56
-    },
-    {
-      "id": "auto_j5kpbq",
-      "name": "**MINORITY** Definition & Meaning - **Merriam-Webster**",
-      "link": "https://www.bing.com/ck/a?!&&p=67a373ca053460bd797571be7bbae99e15e85cd0ae35db94eaba91002e310f90JmltdHM9MTc5NTk5NjgwMA&ptn=3&ver=2&hsh=4&fclid=3a4cd102-9365-6fed-07bd-c92392926ee0&u=a1aHR0cHM6Ly93d3cubWVycmlhbS13ZWJzdGVyLmNvbS9kaWN0aW9uYXJ5L21pbm9yaXR5&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_c9zox",
-      "name": "ip%20India%20guidelines%20notification%20scholarship%20official%20trusted%20India&toHttps=1&redig=310CD01C08544FFFB086F8",
-      "link": "https://www.bing.com/?FORM=Z9FD1",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_1xfm6n7",
-      "name": "al%20trusted%20India&toHttps=1&redig=310CD01C08544FFFB086F89FB1C9A2FF&rdr=1&rdrig=C29B7F6A6AEA48CFAAD3BB48FE8E2F67) [Rew",
-      "link": "http://localhost/c204bf19f78776c25e5ce1a602bee57e",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_1kbff5d",
-      "name": "All",
-      "link": "https://www.bing.com/?scope=web&FORM=HDRSC1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_8jf0oi",
-      "name": "AI Mode",
-      "link": "https://www.bing.com/copilotsearch?q=student+scholarship+India+guidelines+notification+scholarship+official+trusted+India&FORM=CSSCOP",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_wzjenc",
-      "name": "Images",
-      "link": "https://www.bing.com/ck/a?!&&p=4a2153ec935ad88073b50bc1350ec108b3b6f957a9346fe7949c677d927271e8JmltdHM9MTc5NTk5NjgwMA&ptn=3&ver=2&hsh=4&fclid=19d56e49-5193-6825-20fd-766850096969&u=a1L2ltYWdlcy9zZWFyY2g_cT1zdHVkZW50K3NjaG9sYXJzaGlwK0luZGlhK2d1aWRlbGluZXMrbm90aWZpY2F0aW9uK3NjaG9sYXJzaGlwK29mZmljaWFsK3RydXN0ZWQrSW5kaWEmRk9STT1IRFJTQzI&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_4qon2m",
-      "name": "**StudentVUE** - Edupoint",
-      "link": "https://www.bing.com/ck/a?!&&p=8303de04a6785b2fa4d9e84d532c32306f9adffd9b751987b4b4a88b3ecd958dJmltdHM9MTc5NTk5NjgwMA&ptn=3&ver=2&hsh=4&fclid=19d56e49-5193-6825-20fd-766850096969&u=a1aHR0cHM6Ly9tZC1tY3BzLmVkdXBvaW50LmNvbS9QWFAyX0xvZ2luX1N0dWRlbnQuYXNweA&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_1uylfjb",
-      "name": "Learn more",
-      "link": "https://www.bing.com/ck/a?!&&p=91328af0a0bd08f1c47bb972f7c953afba02780e042289258342a0b3cce7db2cJmltdHM9MTc5NTk5NjgwMA&ptn=3&ver=2&hsh=4&fclid=19d56e49-5193-6825-20fd-766850096969&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZDE4ZmM4MTUtYWMzNy00NzIzLWJjNjctOTIyOWNlM2ViNmEzPw&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_1haghbw",
-      "name": "825-20fd-766850096969&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZD",
-      "link": "https://www.bing.com/copilotsearch?q=student%20scholarship%20India%20guidelines%20notification%20scholarship%20official%20trusted%20India&form=CSBSBX",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_pxn9gp",
-      "name": "**Telangana** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=23e25ecbaf6ea954bdebd133c274dff191c792c4db29e1e06224aef8d4c3cec2JmltdHM9MTc5NTk5NjgwMA&ptn=3&ver=2&hsh=4&fclid=149bac76-331c-6eba-1bab-b45732416fa5&u=a1aHR0cHM6Ly9lbi5tLndpa2lwZWRpYS5vcmcvd2lraS9UZWxhbmdhbmE&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_13xvyn5",
-      "name": "**SC**.GOV - Home | **South Carolina**",
-      "link": "https://www.bing.com/ck/a?!&&p=d049bb92379032678babf98daa9efc421c9bae32a04c5ad9f80d1dbeec4d447cJmltdHM9MTc5NTk5NjgwMA&ptn=3&ver=2&hsh=4&fclid=06996bbe-7224-6fd3-1e26-739f736b6ed2&u=a1aHR0cHM6Ly9zYy5nb3Yv&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
     }
   ],
   "skippedRecords": [],
