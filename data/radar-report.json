@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T14:10:48.959Z",
-  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T21:46:15.202Z",
+  "date": "2026-12-01",
   "mode": "auto-check-and-write",
   "firestore": {
     "enabled": true,
@@ -15,31 +15,31 @@
       "source": "National Scholarship Portal",
       "found": 18,
       "errors": 0,
-      "ms": 6236
+      "ms": 5398
     },
     {
       "source": "AICTE Official Site",
       "found": 1,
       "errors": 1,
-      "ms": 494
+      "ms": 654
     },
     {
       "source": "AP Jnanabhumi",
       "found": 1,
       "errors": 1,
-      "ms": 5917
+      "ms": 930
     },
     {
       "source": "Telangana ePASS",
       "found": 9,
       "errors": 6,
-      "ms": 5026
+      "ms": 5304
     },
     {
       "source": "UGC Official Site",
       "found": 5,
       "errors": 0,
-      "ms": 7356
+      "ms": 7236
     }
   ],
   "totals": {
@@ -58,11 +58,13 @@
       "state": "andhra-pradesh",
       "deadlineDate": "2026-11-30",
       "decision": "skipDuplicate",
-      "confidence": 100,
+      "confidence": 84,
       "issues": [
         "Duplicate already exists: Students may apply for one merit-based scholarship scheme and one or more welfare-based scholarship schemes from AY 2026–27, as per scheme eligibility criteria"
       ],
-      "warnings": [],
+      "warnings": [
+        "Missing future deadline date; draft will use placeholder deadline."
+      ],
       "duplicateName": "Students may apply for one merit-based scholarship scheme and one or more welfare-based scholarship schemes from AY 2026–27, as per scheme eligibility criteria",
       "draftWillUsePlaceholderDeadline": false
     },
@@ -73,11 +75,13 @@
       "state": "andhra-pradesh",
       "deadlineDate": "2026-11-30",
       "decision": "skipDuplicate",
-      "confidence": 100,
+      "confidence": 84,
       "issues": [
         "Duplicate already exists: Students may apply for one merit-based scholarship scheme and one or more welfare-based scholarship schemes from AY 2026–27, as per scheme eligibility criteria"
       ],
-      "warnings": [],
+      "warnings": [
+        "Missing future deadline date; draft will use placeholder deadline."
+      ],
       "duplicateName": "Students may apply for one merit-based scholarship scheme and one or more welfare-based scholarship schemes from AY 2026–27, as per scheme eligibility criteria",
       "draftWillUsePlaceholderDeadline": false
     },
@@ -539,7 +543,7 @@
       "sourceName": "UGC Official Site",
       "sourceUrl": "https://www.ugc.gov.in/Home/student_Corner",
       "state": "andhra-pradesh",
-      "deadlineDate": "2026-11-30",
+      "deadlineDate": "2026-12-02",
       "decision": "skipDuplicate",
       "confidence": 100,
       "issues": [
@@ -554,7 +558,7 @@
       "sourceName": "UGC Official Site",
       "sourceUrl": "https://www.ugc.gov.in/Home/student_Corner",
       "state": "andhra-pradesh",
-      "deadlineDate": "2026-11-30",
+      "deadlineDate": "2026-12-02",
       "decision": "skipDuplicate",
       "confidence": 100,
       "issues": [
@@ -569,7 +573,7 @@
       "sourceName": "UGC Official Site",
       "sourceUrl": "https://scholarship.canarabank.bank.in/",
       "state": "andhra-pradesh",
-      "deadlineDate": "2026-11-30",
+      "deadlineDate": "2026-12-02",
       "decision": "review",
       "confidence": 78,
       "issues": [
