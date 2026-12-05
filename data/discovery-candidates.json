@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:41:29.472Z",
+  "generatedAt": "2026-12-05T12:24:51.849Z",
   "candidates": [
     {
       "name": " The PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students is now open for receiving Fresh applications",
@@ -321,13 +321,14 @@
       "state": "telangana",
       "deadlineDate": "",
       "decision": "skipDuplicate",
-      "confidence": 65,
+      "confidence": 55,
       "issues": [
         "Duplicate already exists: Telangana ePASS Post-Matric Scholarship",
         "Weak scholarship name."
       ],
       "warnings": [
-        "Missing future deadline date; draft will use placeholder deadline."
+        "Missing future deadline date; draft will use placeholder deadline.",
+        "Eligibility note is short."
       ],
       "duplicateName": "Telangana ePASS Post-Matric Scholarship",
       "draftWillUsePlaceholderDeadline": false
@@ -369,7 +370,7 @@
       "sourceName": "UGC Official Site",
       "sourceUrl": "https://www.ugc.gov.in/Home/student_Corner",
       "state": "andhra-pradesh",
-      "deadlineDate": "2026-12-04",
+      "deadlineDate": "2026-12-05",
       "decision": "skipDuplicate",
       "confidence": 100,
       "issues": [
@@ -384,7 +385,7 @@
       "sourceName": "UGC Official Site",
       "sourceUrl": "https://www.ugc.gov.in/Home/student_Corner",
       "state": "andhra-pradesh",
-      "deadlineDate": "2026-12-04",
+      "deadlineDate": "2026-12-05",
       "decision": "skipDuplicate",
       "confidence": 100,
       "issues": [
@@ -399,7 +400,7 @@
       "sourceName": "UGC Official Site",
       "sourceUrl": "https://scholarship.canarabank.bank.in/",
       "state": "andhra-pradesh",
-      "deadlineDate": "2026-12-04",
+      "deadlineDate": "2026-12-05",
       "decision": "review",
       "confidence": 78,
       "issues": [
