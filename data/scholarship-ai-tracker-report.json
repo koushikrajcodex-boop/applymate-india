@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-05T11:17:36.371Z",
+  "generatedAt": "2026-12-06T11:01:23.235Z",
   "mode": "tracker",
   "collection": "scholarships",
-  "checked": 921,
+  "checked": 923,
   "active": 46,
   "promoted": 0,
   "expired": 0,
-  "needsReview": 921,
+  "needsReview": 923,
   "failed": 0,
   "autoPromoteDrafts": true,
   "autoPublishThreshold": 85,
-  "explainer": "AI tracker checked 921 scholarship record(s), promoted 0, expired 0, flagged 921 for review, failed 0.",
+  "explainer": "AI tracker checked 923 scholarship record(s), promoted 0, expired 0, flagged 923 for review, failed 0.",
   "actions": [
     {
       "id": "03dA3PVA7PjzR7cuqcRT",
@@ -933,6 +933,16 @@
       "deadlineDate": "2099-12-31"
     },
     {
+      "id": "auto_138g4s2",
+      "name": "2027 What is **Engineering** and What Do Engineers Do? - Research.com",
+      "action": "flag",
+      "statusBefore": "draft",
+      "statusAfter": "draft",
+      "reason": "missing trusted source URL/source name; missing real deadline date; AI confidence below 85%",
+      "aiConfidence": 42,
+      "deadlineDate": "2099-12-31"
+    },
+    {
       "id": "auto_13czdd1",
       "name": "Image 52",
       "action": "flag",
@@ -995,16 +1005,6 @@
     {
       "id": "auto_13mdhry",
       "name": "Corporate and Institutional Banking | **Standard Chartered**",
-      "action": "flag",
-      "statusBefore": "draft",
-      "statusAfter": "draft",
-      "reason": "missing trusted source URL/source name; missing real deadline date; AI confidence below 85%",
-      "aiConfidence": 42,
-      "deadlineDate": "2099-12-31"
-    },
-    {
-      "id": "auto_13nb95r",
-      "name": "**StudentVUE** - Phoenix Union High School District",
       "action": "flag",
       "statusBefore": "draft",
       "statusAfter": "draft",

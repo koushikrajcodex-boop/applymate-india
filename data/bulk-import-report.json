@@ -1,24 +1,43 @@
 {
-  "generatedAt": "2026-12-05T11:12:43.093Z",
+  "generatedAt": "2026-12-06T10:56:33.307Z",
   "mode": "import",
   "importMode": "auto_active",
   "sourcePack": "all",
   "sourcePackLabel": "All Packs",
   "collection": "scholarships",
-  "added": 0,
-  "updated": 17,
+  "added": 2,
+  "updated": 46,
   "skipped": 0,
   "failed": 0,
   "activeCandidates": 0,
-  "draftCandidates": 17,
+  "draftCandidates": 48,
   "autoPublishThreshold": 85,
   "secretStatus": {
     "firebaseServiceAccount": "present",
     "firebaseProjectId": "using-service-account-project"
   },
-  "explainer": "Import finished. Added 0, refreshed 17, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 17.",
-  "feedGeneratedAt": "2026-12-05T11:12:31.354Z",
-  "imported": [],
+  "explainer": "Import finished. Added 2, refreshed 46, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 48.",
+  "feedGeneratedAt": "2026-12-06T10:55:15.721Z",
+  "imported": [
+    {
+      "id": "auto_he5vmw",
+      "name": "Uninstall Google Chrome",
+      "link": "https://www.bing.com/ck/a?!&&p=6996ecbdfb3bcb8f10793205e11ae9efcd68cb80caf8e5704cf5215dee7e9b96JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=1da88e52-55ba-6c0b-2f78-967554266d01&u=a1aHR0cHM6Ly9zdXBwb3J0Lmdvb2dsZS5jb20vY2hyb21lL2Fuc3dlci85NTMxOT9obD1lbiZjbz1HRU5JRS5QbGF0Zm9ybSUzRERlc2t0b3A&ntb=1",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 52,
+      "sourceTrust": "review"
+    },
+    {
+      "id": "auto_138g4s2",
+      "name": "2027 What is **Engineering** and What Do Engineers Do? - Research.com",
+      "link": "https://www.bing.com/ck/a?!&&p=9989ef98d2677efd30a77023361a06ab921574cdbef6be9ea1b9b3c801be3166JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=03fd1634-3fad-63f6-13bd-0e133e5662ed&u=a1aHR0cHM6Ly9yZXNlYXJjaC5jb20vY2FyZWVycy93aGF0LWlzLWVuZ2luZWVyaW5nLWFuZC13aGF0LWRvLWVuZ2luZWVycy1kbw&ntb=1",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 42,
+      "sourceTrust": "review"
+    }
+  ],
   "updatedRecords": [
     {
       "id": "FP3ZGiBR81mtoXNttDEy",
@@ -155,6 +174,238 @@
       "status": "draft",
       "reason": "same_url_already_exists",
       "aiConfidence": 56
+    },
+    {
+      "id": "auto_14fgt6u",
+      "name": "Home | Federal **Student** Aid",
+      "link": "https://www.bing.com/ck/a?!&&p=22eeda5109380e330769ff415589b55c3aac2744c28c45c9067c05570b3f9133JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=030b97cf-bf37-6e61-06f7-8fe8beca6f19&u=a1aHR0cHM6Ly9zdHVkZW50YWlkLmdvdi8&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_1j21ybu",
+      "name": "Image 7: Drop an image here",
+      "link": "https://r.bing.com/rp/UusW4P7f5q9mXctgEuZhyIziufA.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_1b5oeld",
+      "name": "Image 8: Drop an image here",
+      "link": "https://r.bing.com/rp/4A9D07RlW6M7gPmPQQydX3khDJc.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_1lwf3wj",
+      "name": "Image 9",
+      "link": "https://r.bing.com/rp/OHA5u4HW70mLbGkOE41WRDXcYTY.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_1c8fj3k",
+      "name": "Image 10: paste image link to search",
+      "link": "https://r.bing.com/rp/UzLAW1Q1WOatPD4L3XbeKD9b0Lg.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_1ewimyc",
+      "name": "Flights",
+      "link": "https://www.bing.com/ck/a?!&&p=360588915f2dc69f7cc31ba9fdc2ff20f31a59b75909bd616b16a446acfc73caJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=03fd1634-3fad-63f6-13bd-0e133e5662ed&u=a1L3RyYXZlbC9zZWFyY2g_cT1lbmdpbmVlcmluZytzdHVkZW50K3NjaG9sYXJzaGlwK0luZGlhK0FJQ1RFK2NvcnBvcmF0ZStmb3VuZGF0aW9uK3NjaG9sYXJzaGlwK29mZmljaWFsK3RydXN0ZWQrSW5kaWEmbT1mbGlnaHRzJkZPUk09RkJTQ09Q&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_ai3n9y",
+      "name": "Read more",
+      "link": "https://www.bing.com/ck/a?!&&p=04a68bfb02f668b3b235e3870595d234966685969d12b9768b8cc646166af28aJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=068c1852-ad48-644d-397a-0075acb7655a&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tLw&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_i64p2h",
+      "name": "Scholarships 2026 - **Indian Students**, National and Study Abroad",
+      "link": "https://www.bing.com/ck/a?!&&p=c01e5af2328e987a0404a9d32f00cdc0de8e63cf4e67d8243bb1c6a8bee8cad1JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=068c1852-ad48-644d-397a-0075acb7655a&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL3NjaG9sYXJzaGlwcw&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_1bc59nm",
+      "name": "Live Scholarship Applications 2026-27 – Apply Online Now - **Buddy4Study**",
+      "link": "https://www.bing.com/ck/a?!&&p=e71452b8839b7163ddee74a1294ec1d35c03ff915161166c63b6b25dab6749d3JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=068c1852-ad48-644d-397a-0075acb7655a&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL29ubGluZS1hcHBsaWNhdGlvbi1mb3Jt&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_1h95y3b",
+      "name": "Track **scholarship application status | Buddy4Study**",
+      "link": "https://www.bing.com/ck/a?!&&p=bf3d54a9faf477202a19b27566eda8fb4390a4b5d9d5732e4f949243606a75abJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=068c1852-ad48-644d-397a-0075acb7655a&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL215cHJvZmlsZS9hcHBsaWNhdGlvbi1zdGF0dXM&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_190okbb",
+      "name": "Scholarship portal for Indian students | Find online ... - **Buddy4Study**",
+      "link": "https://www.bing.com/ck/a?!&&p=4ea7cdaebf5a20313a878cd1aa9a55e9472ae66f208e632e19f45a71247d4141JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=068c1852-ad48-644d-397a-0075acb7655a&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL2xvZ2lu&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_1hrbo7n",
+      "name": "Video Interaction",
+      "link": "https://www.bing.com/ck/a?!&&p=2226d543d5a9537044341e4f0f42a67e2c0d4e6707e19b61301c8c356a61dacaJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=068c1852-ad48-644d-397a-0075acb7655a&u=a1aHR0cHM6Ly92aWRlby1hcHAuYnVkZHk0c3R1ZHkuY29tLw&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_1kq32lj",
+      "name": "Scholarships for indian students",
+      "link": "https://www.bing.com/ck/a?!&&p=2401fc95db97e53c6730b6b5064ce107fa6af3ea7d33425c1a4e5e8ae64e674fJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=068c1852-ad48-644d-397a-0075acb7655a&u=a1aHR0cHM6Ly9hcHAuYnVkZHk0c3R1ZHkuY29tLw&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_c9zox",
+      "name": "India%20AICTE%20corporate%20foundation%20scholarship%20official%20trusted%20India&toHttps=1&redig=1869B52379EF43FDAF0F09",
+      "link": "https://www.bing.com/?FORM=Z9FD1",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_187h6st",
+      "name": "Image 4: Close",
+      "link": "https://r.bing.com/rp/fdVZU4ttbw8NDRm6H3I5BW3_vCo.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1iq8b3c",
+      "name": "Image 5: Close",
+      "link": "https://r.bing.com/rp/4L4QdyjTv0HYE2Ig2ol9eYoqxg8.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1x5mknk",
+      "name": "Image 6",
+      "link": "https://r.bing.com/rp/Fsa_OI0AplCnVoXGca8ALOo0S0s.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_oncxxh",
+      "name": "icial%20trusted%20India&toHttps=1&redig=1869B52379EF43FDAF0F0931E65C9443&rdr=1&rdrig=AA6946229875442F9AD97601343CFC4A) T",
+      "link": "https://www.bing.com/images",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1xfm6n7",
+      "name": "875442F9AD97601343CFC4A) To use Visual Search, enable the camera in this browser [](https://www.bing.com/images) [Reward",
+      "link": "http://localhost/c204bf19f78776c25e5ce1a602bee57e",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_8jf0oi",
+      "name": "AI Mode",
+      "link": "https://www.bing.com/copilotsearch?q=engineering+student+scholarship+India+AICTE+corporate+foundation+scholarship+official+trusted+India&FORM=CSSCOP",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1kbff5d",
+      "name": "All",
+      "link": "https://www.bing.com/?scope=web&FORM=HDRSC1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_18u2g7k",
+      "name": "Web",
+      "link": "https://www.bing.com/ck/a?!&&p=3d2158239244002fcd20710204a5b7e4dd0515bc060596991e3f25d1868cafccJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=03fd1634-3fad-63f6-13bd-0e133e5662ed&u=a1L3NlYXJjaD9xPWVuZ2luZWVyaW5nK3N0dWRlbnQrc2Nob2xhcnNoaXArSW5kaWErQUlDVEUrY29ycG9yYXRlK2ZvdW5kYXRpb24rc2Nob2xhcnNoaXArb2ZmaWNpYWwrdHJ1c3RlZCtJbmRpYSZ3ZWJzY3A9MSZGT1JNPUhEUldTQw&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1uylfjb",
+      "name": "Learn more",
+      "link": "https://www.bing.com/ck/a?!&&p=2e94832b56cf1d29a2de631f25159844704bd718d5de13b9ddbce9a78c0e439dJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=03fd1634-3fad-63f6-13bd-0e133e5662ed&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZDE4ZmM4MTUtYWMzNy00NzIzLWJjNjctOTIyOWNlM2ViNmEzPw&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1cpmlbl",
+      "name": "ndia%20AICTE%20corporate%20foundation%20scholarship%20official%20trusted%20India&toHttps=1&redig=1869B52379EF43FDAF0F093",
+      "link": "https://www.bing.com/copilotsearch?q=engineering%20student%20scholarship%20India%20AICTE%20corporate%20foundation%20scholarship%20official%20trusted%20India&form=CSBSBX",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_12dxzsv",
+      "name": "**Andhra Pradesh** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=4ab5f8e80ca73dd0f48d2cdd36027539492211b805d55e6e29438997f6da06ebJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=2701ff50-e393-6069-0ed7-e777e2ef611b&u=a1aHR0cHM6Ly9lbi5tLndpa2lwZWRpYS5vcmcvd2lraS9BbmRocmFfUHJhZGVzaA&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_pxn9gp",
+      "name": "**Telangana** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=428c8da08643c6ed5d00828066c2dd7c05c34b87902b3293be1bdc51ccf2c309JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=37c5729d-0bf1-63c8-283b-6aba0a47628e&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvVGVsYW5nYW5h&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1lwoa31",
+      "name": "**South Carolina** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=238fde02efca4bacfc223fb139b25a01699ad125a17cf2af3aa64bd20f52e72bJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=08ad89fd-b677-6042-3e9a-91dab7a161cc&u=a1aHR0cHM6Ly9lbi5tLndpa2lwZWRpYS5vcmcvd2lraS9Tb3V0aF9DYXJvbGluYQ&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_13f80f8",
+      "name": "**Buddy4Study**",
+      "link": "https://www.bing.com/ck/a?!&&p=39e9c976e5a833d366aaa799b4eb4233d35e7d2b58f693805f8f41069e4bf251JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=068c1852-ad48-644d-397a-0075acb7655a&u=a1aHR0cHM6Ly9zbXMuYnVkZHk0c3R1ZHkuY29tLw&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_rclte1",
+      "name": "Welcome Back! - partners.**buddy4study**.com",
+      "link": "https://www.bing.com/ck/a?!&&p=41e86188816fd83b99eb29bab83179baa5ccce53d6df83e21930ff563087fe57JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=068c1852-ad48-644d-397a-0075acb7655a&u=a1aHR0cHM6Ly9wYXJ0bmVycy5idWRkeTRzdHVkeS5jb20vbG9naW4&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 34
     }
   ],
   "skippedRecords": [],
