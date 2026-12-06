@@ -1,220 +1,454 @@
 Scholarship Name National Scholarship Portal
 State National
 Education any
-Categories any
+Categories general, sc, st, obc, ews, minority
 Gender any
 Amount Varies as per official rules
 Income limit 0
 Deadline date 
 Official link https://scholarships.gov.in/
 Source National Scholarship Portal
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: Government of India scholarship portal for central and state scholarship schemes. Use NSP for verified scheme listings, OTR, applications, and status checks.
+Eligibility Auto-discovered from curated_trusted_portal. Verify provider page/PDF before publishing. Seed: National Scholarship Portal. Snippet: Government of India scholarship portal for central and state scholarship schemes. Use NSP for verified scholarship scheme listings, OTR, applications, and status checks.
 Income note Verify income rules on provider/official portal.
 ---
-Scholarship Name AICTE Student Development Schemes
+Scholarship Name AICTE Pragati, Saksham and Swanath Scholarships
 State National
-Education engineering technical
-Categories any
+Education engineering
+Categories general, sc, st, obc, ews, minority
 Gender any
 Amount Varies as per official rules
 Income limit 0
 Deadline date 
 Official link https://www.aicte-india.org/schemes/students-development-schemes
-Source AICTE Student Development Schemes
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: AICTE student schemes including Pragati, Saksham and Swanath scholarships for technical education students. Verify current year guidelines on AICTE/NSP.
-Income note Verify income rules on provider/official portal.
----
-Scholarship Name AP Jnanabhumi Scholarships
-State Andhra Pradesh
-Education post matric degree engineering
-Categories SC ST BC minority EBC
-Gender any
-Amount Varies as per official rules
-Income limit 0
-Deadline date 
-Official link https://jnanabhumi.ap.gov.in/
-Source AP Jnanabhumi Scholarships
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: Andhra Pradesh Jnanabhumi portal for post-matric and related student scholarship services. Verify latest application status and scheme rules on the portal.
-Income note Verify income rules on provider/official portal.
----
-Scholarship Name Telangana ePASS Scholarships
-State Telangana
-Education post matric degree engineering
-Categories SC ST BC EBC minority
-Gender any
-Amount Varies as per official rules
-Income limit 0
-Deadline date 
-Official link https://telanganaepass.cgg.gov.in/
-Source Telangana ePASS Scholarships
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: Telangana ePASS portal for pre-matric, post-matric and overseas scholarship services. Verify application windows and eligibility on the portal.
-Income note Verify income rules on provider/official portal.
----
-Scholarship Name Pragati Scholarship for Girl Students
-State National
-Education engineering technical diploma degree
-Categories girls
-Gender any
-Amount Varies as per official rules
-Income limit 0
-Deadline date 
-Official link https://www.aicte-india.org/schemes/students-development-schemes/Pragati/General-Instructions
-Source Pragati Scholarship for Girl Students
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: AICTE Pragati is intended for girl students in technical education. Verify latest application route and eligibility on AICTE/NSP.
+Source AICTE
+Eligibility Auto-discovered from curated_trusted_portal. Verify provider page/PDF before publishing. Seed: AICTE. Snippet: AICTE student development schemes including Pragati, Saksham and Swanath scholarships for technical education students. Verify current year guidelines on AICTE/NSP.
 Income note Verify income rules on provider/official portal.
 ---
 Scholarship Name UGC Scholarships and Fellowships
 State National
-Education degree pg
-Categories any
+Education degree, pg
+Categories general, sc, st, obc, ews, minority
 Gender any
 Amount Varies as per official rules
 Income limit 0
 Deadline date 
 Official link https://www.ugc.gov.in/
-Source UGC Scholarships and Fellowships
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: UGC scholarship and fellowship information for higher education students. Verify active schemes and notifications on UGC and NSP.
+Source UGC
+Eligibility Auto-discovered from curated_trusted_portal. Verify provider page/PDF before publishing. Seed: UGC. Snippet: UGC scholarship and fellowship information for higher education students. Verify active schemes and notifications on UGC and NSP.
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name AP Jnanabhumi Scholarships
+State Andhra Pradesh
+Education degree, engineering
+Categories sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://jnanabhumi.ap.gov.in/
+Source AP Jnanabhumi
+Eligibility Auto-discovered from curated_trusted_portal. Verify provider page/PDF before publishing. Seed: AP Jnanabhumi. Snippet: Andhra Pradesh Jnanabhumi portal for post-matric and related student scholarship services. Verify latest application status and scheme rules on the portal.
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name Telangana ePASS Scholarships
+State Telangana
+Education school, degree, engineering
+Categories sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://telanganaepass.cgg.gov.in/
+Source Telangana ePASS
+Eligibility Auto-discovered from curated_trusted_portal. Verify provider page/PDF before publishing. Seed: Telangana ePASS. Snippet: Telangana ePASS portal for pre-matric, post-matric and overseas scholarship services. Verify current application windows and eligibility on the portal.
 Income note Verify income rules on provider/official portal.
 ---
 Scholarship Name MahaDBT Scholarship Portal
 State Maharashtra
-Education post matric degree
-Categories any
+Education degree
+Categories general, sc, st, obc, ews, minority
 Gender any
 Amount Varies as per official rules
 Income limit 0
 Deadline date 
 Official link https://mahadbt.maharashtra.gov.in/
-Source MahaDBT Scholarship Portal
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: Maharashtra DBT portal for student scholarship schemes. Verify department-wise schemes, eligibility and deadlines on the portal.
+Source mahadbt.maharashtra
+Eligibility Auto-discovered from curated_trusted_portal. Verify provider page/PDF before publishing. Seed: MahaDBT. Snippet: Maharashtra DBT portal for student scholarship schemes. Verify department-wise schemes, eligibility and deadlines on the portal.
 Income note Verify income rules on provider/official portal.
 ---
 Scholarship Name Karnataka State Scholarship Portal
 State Karnataka
-Education post matric degree
-Categories SC ST OBC minority
+Education degree
+Categories sc, st, obc, minority
 Gender any
 Amount Varies as per official rules
 Income limit 0
 Deadline date 
 Official link https://ssp.postmatric.karnataka.gov.in/
-Source Karnataka State Scholarship Portal
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: Karnataka State Scholarship Portal for post-matric scholarships. Verify scheme eligibility, status and deadlines on the portal.
+Source ssp.postmatric
+Eligibility Auto-discovered from curated_trusted_portal. Verify provider page/PDF before publishing. Seed: Karnataka SSP. Snippet: Karnataka State Scholarship Portal for post-matric scholarships. Verify scheme eligibility, status and deadlines on the portal.
 Income note Verify income rules on provider/official portal.
 ---
 Scholarship Name Rajasthan SJE Scholarship Portal
 State Rajasthan
-Education post matric degree
-Categories SC ST OBC EWS
+Education degree
+Categories sc, st, obc, ews
 Gender any
 Amount Varies as per official rules
 Income limit 0
 Deadline date 
 Official link https://sjmsnew.rajasthan.gov.in/
-Source Rajasthan SJE Scholarship Portal
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: Rajasthan Social Justice and Empowerment scholarship portal for state scholarship schemes. Verify current session dates and eligibility on official portal.
-Income note Verify income rules on provider/official portal.
----
-Scholarship Name CBSE Single Girl Child Scholarship
-State National
-Education school
-Categories girls
-Gender any
-Amount Varies as per official rules
-Income limit 0
-Deadline date 
-Official link https://www.cbse.gov.in/
-Source CBSE Single Girl Child Scholarship
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: CBSE scholarship information for eligible single girl child students. Verify current notification and application window on CBSE.
+Source sjmsnew.rajasthan
+Eligibility Auto-discovered from curated_trusted_portal. Verify provider page/PDF before publishing. Seed: Rajasthan SJE. Snippet: Rajasthan Social Justice and Empowerment scholarship portal for state scholarship schemes. Verify current session dates and eligibility on official portal.
 Income note Verify income rules on provider/official portal.
 ---
 Scholarship Name Buddy4Study Scholarship Listings
 State National
-Education school degree engineering medical pg
-Categories any
+Education school, degree, engineering, medical, pg
+Categories general, sc, st, obc, ews, minority
 Gender any
 Amount Varies as per official rules
 Income limit 0
 Deadline date 
 Official link https://www.buddy4study.com/scholarships
-Source Buddy4Study Scholarship Listings
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: Trusted scholarship listing platform with government, corporate, foundation and private scholarship opportunities. Use as discovery source and verify original provider before publishing.
+Source Buddy4Study
+Eligibility Auto-discovered from curated_trusted_portal. Verify provider page/PDF before publishing. Seed: Buddy4Study. Snippet: Trusted scholarship listing platform with government, corporate, foundation and private scholarship opportunities. Use as discovery source and verify original provider before publishing.
 Income note Verify income rules on provider/official portal.
 ---
 Scholarship Name Vidyasaarathi Scholarship Portal
 State National
-Education degree diploma engineering
-Categories any
+Education degree, engineering
+Categories general, sc, st, obc, ews, minority
 Gender any
 Amount Varies as per official rules
 Income limit 0
 Deadline date 
 Official link https://www.vidyasaarathi.co.in/Vidyasaarathi/
-Source Vidyasaarathi Scholarship Portal
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: NSDL e-Gov Vidyasaarathi portal for corporate and foundation scholarship schemes. Use as discovery source and verify scheme details before publishing.
+Source Vidyasaarathi
+Eligibility Auto-discovered from curated_trusted_portal. Verify provider page/PDF before publishing. Seed: Vidyasaarathi. Snippet: NSDL e-Gov Vidyasaarathi portal for corporate and foundation scholarship schemes. Use as discovery source and verify scheme details before publishing.
 Income note Verify income rules on provider/official portal.
 ---
 Scholarship Name Foundation For Excellence Scholarship
 State National
-Education engineering medical professional
-Categories any
+Education engineering, medical
+Categories general, sc, st, obc, ews, minority
 Gender any
 Amount Varies as per official rules
 Income limit 0
 Deadline date 
 Official link https://ffe.org/scholarships/
-Source Foundation For Excellence Scholarship
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: Foundation For Excellence supports academically bright and economically needy students pursuing professional higher education in India. Verify active application cycle on FFE.
-Income note Verify income rules on provider/official portal.
+Source Foundation For Excellence
+Eligibility Auto-discovered from curated_trusted_portal. Verify provider page/PDF before publishing. Seed: Foundation For Excellence. Snippet: Foundation For Excellence supports academically bright and economically needy students pursuing professional higher education in India. Verify active application cycle on FFE.
+Income note Foundation For Excellence supports academically bright and economically needy students pursuing professional higher education in India. Verify active application cycle on FFE.
 ---
 Scholarship Name HDFC Bank Parivartan ECSS Scholarship
 State National
-Education school degree pg
-Categories any
+Education school, degree, pg
+Categories general, sc, st, obc, ews, minority
 Gender any
 Amount Varies as per official rules
 Income limit 0
 Deadline date 
 Official link https://www.hdfcbank.com/personal/resources/learning-centre/pay/hdfc-bank-parivartans-educational-crisis-scholarship-support-ecss
-Source HDFC Bank Parivartan ECSS Scholarship
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: HDFC Bank Parivartan ECSS scholarship support for students facing financial need/crisis. Verify current application link and deadlines from HDFC/Buddy4Study.
-Income note Verify income rules on provider/official portal.
+Source HDFC Bank
+Eligibility Auto-discovered from curated_trusted_portal. Verify provider page/PDF before publishing. Seed: HDFC Bank. Snippet: HDFC Bank Parivartan ECSS scholarship support for students facing financial need/crisis. Verify current application link and deadlines from HDFC/Buddy4Study.
+Income note HDFC Bank Parivartan ECSS scholarship support for students facing financial need/crisis. Verify current application link and deadlines from HDFC/Buddy4Study.
 ---
 Scholarship Name Reliance Foundation Scholarships
 State National
-Education degree pg
-Categories any
+Education degree, pg
+Categories general, sc, st, obc, ews, minority
 Gender any
 Amount Varies as per official rules
 Income limit 0
 Deadline date 
 Official link https://scholarships.reliancefoundation.org/
-Source Reliance Foundation Scholarships
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: Reliance Foundation scholarships for undergraduate and postgraduate students. Verify active cycle, eligibility and benefits on official portal.
+Source Reliance Foundation
+Eligibility Auto-discovered from curated_trusted_portal. Verify provider page/PDF before publishing. Seed: Reliance Foundation. Snippet: Reliance Foundation scholarships for undergraduate and postgraduate students. Verify active cycle, eligibility and benefits on official portal.
 Income note Verify income rules on provider/official portal.
 ---
 Scholarship Name Tata Trusts Education Grants
 State National
-Education degree pg
-Categories any
+Education degree, pg
+Categories general, sc, st, obc, ews, minority
 Gender any
 Amount Varies as per official rules
 Income limit 0
 Deadline date 
 Official link https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants
-Source Tata Trusts Education Grants
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: Tata Trusts education grants and support programmes. Verify active grant windows and eligibility on Tata Trusts.
+Source Tata Trusts
+Eligibility Auto-discovered from curated_trusted_portal. Verify provider page/PDF before publishing. Seed: Tata Trusts. Snippet: Tata Trusts education grants and support programmes. Verify active grant windows and eligibility on Tata Trusts.
 Income note Verify income rules on provider/official portal.
 ---
 Scholarship Name Aditya Birla Scholarship Programme
 State National
-Education engineering management law
-Categories any
+Education engineering
+Categories general, sc, st, obc, ews, minority
 Gender any
 Amount Varies as per official rules
 Income limit 0
 Deadline date 
 Official link https://www.adityabirlascholars.net/
-Source Aditya Birla Scholarship Programme
-Eligibility Auto-discovered by source pack all. Verify source before publishing. Snippet: Aditya Birla Scholarship Programme for selected institutions and students. Verify participating institutes and active process on official site.
+Source Aditya Birla Scholars
+Eligibility Auto-discovered from curated_trusted_portal. Verify provider page/PDF before publishing. Seed: Aditya Birla Scholars. Snippet: Aditya Birla Scholarship Programme for selected institutions and students. Verify participating institutes and active process on official site.
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name AI Mode
+State National
+Education degree, engineering, medical
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/copilotsearch?q=Foundation+For+Excellence+scholarship+India+engineering+medical+students+National+any+engineering+medical+degree+scholarship+guidelines+notification+scheme+site%3agov.in+OR+site%3anic.in+OR+site%3aac.in+OR+site%3ascholarships.gov.in+OR+site%3aaicte-india.org+OR+site%3augc.gov.in+OR+site%3abuddy4study.com+OR+site%3avidyasaarathi.co.in+OR+site%3affe.org&FORM=CSSCOP
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Foundation For Excellence scholarship. Snippet: [AI Mode](https://www.bing.com/copilotsearch?q=Foundation+For+Excellence+scholarship+India+engineering+medical+students+National+any+engineering+medical+degree+scholarship+guidelines+notification+scheme+site%3agov.in+OR+site%3anic.in+OR+site%3aac.in+OR+site%3ascholarships.gov.in+OR+site%3aaicte-india.org+OR+site%3augc.gov.in+OR+site%3abuddy4study.com+OR+site%3avidyasaarathi.co.in+OR+site%3affe.org&FORM=CSSCOP) * [Web Mode](https://www.bing.com/ck/a?!&&p=500b0275469e6b298717e489f8f7b3aaf8ee7a104150b244dc6525bd712e6f09JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=0dbbfe02-7a8e-656b-13b1-e6257b876479&u=a1L3NlYXJjaD9xPUZvdW5kYXRpb24rRm9yK0V4Y2VsbGVuY2Urc2Nob2xhcnNoaXArSW5kaWErZW5naW5lZXJpbmcrbWVkaWNhbCtzdHVkZW50cytOYXRpb25hbCthbnkrZW5naW5lZXJpbmcrbWVkaWNhbCtkZWdyZWUrc2Nob2xhcnNoaXArZ3VpZGVsaW5lcytub3RpZmljYXRpb24rc2NoZW1lK3NpdGUlM2Fnb3YuaW4rT1Irc2l0ZSUzYW5pYy5pbitPUitzaXRlJTNhYWMuaW4rT1Ir
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name &ptn=3&ver=2&hsh=4&fclid=0dbbfe02-7a8e-656b-13b1-e6257b876479&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2
+State National
+Education degree, engineering, medical
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/copilotsearch?q=Foundation%20For%20Excellence%20scholarship%20India%20engineering%20medical%20students%20National%20any%20engineering%20medical%20degree%20scholarship%20guidelines%20notification%20scheme%20site:gov.in%20OR%20site:nic.in%20OR%20site:ac.in%20OR%20site:scholarships.gov.in%20OR%20site:aicte-india.org%20OR%20site:ugc.gov.in%20OR%20site:buddy4study.com%20OR%20site:vidyasaarathi.co.in%20OR%20site:ffe.org&form=CSBSBX
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Foundation For Excellence scholarship. Snippet: &ptn=3&ver=2&hsh=4&fclid=0dbbfe02-7a8e-656b-13b1-e6257b876479&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZDE4ZmM4MTUtYWMzNy00NzIzLWJjNjctOTIyOWNlM2ViNmEzPw&ntb=1) []( https://www.bing.com/copilotsearch?q=Foundation%20For%20Excellence%20scholarship%20India%20engineering%20medical%20students%20National%20any%20engineering%20medical%20degree%20scholarship%20guidelines%20notification%20scheme%20site:gov.in%20OR%20site:nic.in%20OR%20site:ac.in%20OR%20site:scholarships.gov.in%20OR%20site:aicte-india.org%20OR%20site:ugc.gov.in%20OR%20site:buddy4study.com%20OR%20site:vidyasaarathi.co.in%20OR%20site:ffe.org&form=CSBSBX) [All](https://www.bing.com/search?q=Foundation+For+Excellence+scholarship+India+engineering+medical+students+National+any+engineering+medical+degree+scholarship+guidelines+notification+scheme+site%3agov.in+OR+site%3anic.in+OR+si
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name Read more
+State National
+Education any
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/ck/a?!&&p=a997297531e2e3f4881a83266d7209d0629d928325c1c22bb8059fd1501053b7JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tLw&ntb=1
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Buddy4Study scholarships. Snippet: [Read more](https://www.bing.com/ck/a?!&&p=a997297531e2e3f4881a83266d7209d0629d928325c1c22bb8059fd1501053b7JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tLw&ntb=1) 2. ## [Scholarships 2026 - **Indian Students**, National and Study Abroad](https://www.bing.com/ck/a?!&&p=5c5503f904dc16bd4991e2d10b52794ce94e0922176014dd234c24725e0133d7JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL3NjaG9sYXJzaGlwcw&ntb=1) Please check upcoming scholarships by clicking here. Scholarships 2026 - How to apply Online Scholarship for National and …[Read more](https://www.bing.com/ck/a?!&&p=5c5503f904dc16bd4991e2d10b52794ce94e0922176014dd234c24725e0133d7JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly93d3cuY
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name Scholarships 2026 - **Indian Students**, National and Study Abroad
+State National
+Education any
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/ck/a?!&&p=5c5503f904dc16bd4991e2d10b52794ce94e0922176014dd234c24725e0133d7JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL3NjaG9sYXJzaGlwcw&ntb=1
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Buddy4Study scholarships. Snippet: [Scholarships 2026 - **Indian Students**, National and Study Abroad](https://www.bing.com/ck/a?!&&p=5c5503f904dc16bd4991e2d10b52794ce94e0922176014dd234c24725e0133d7JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL3NjaG9sYXJzaGlwcw&ntb=1) Please check upcoming scholarships by clicking here. Scholarships 2026 - How to apply Online Scholarship for National and …[Read more](https://www.bing.com/ck/a?!&&p=5c5503f904dc16bd4991e2d10b52794ce94e0922176014dd234c24725e0133d7JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL3NjaG9sYXJzaGlwcw&ntb=1) 3. ## [Live Scholarship Applications 2026-27 – Apply Online Now - **Buddy4Study**](https://www.bing.com/ck/a?!&&p=c501841dd6b7b1c0ab2aeceb6fb3b97cd356ba9404ce45458762357339255853JmltdHM9MTc5NjUxNTIwMA&p
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name Live Scholarship Applications 2026-27 – Apply Online Now - **Buddy4Study**
+State National
+Education any
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/ck/a?!&&p=c501841dd6b7b1c0ab2aeceb6fb3b97cd356ba9404ce45458762357339255853JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL29ubGluZS1hcHBsaWNhdGlvbi1mb3Jt&ntb=1
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Buddy4Study scholarships. Snippet: [Live Scholarship Applications 2026-27 – Apply Online Now - **Buddy4Study**](https://www.bing.com/ck/a?!&&p=c501841dd6b7b1c0ab2aeceb6fb3b97cd356ba9404ce45458762357339255853JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL29ubGluZS1hcHBsaWNhdGlvbi1mb3Jt&ntb=1) Complete list of live scholarship applications for 2026-27 - Check eligibility and deadlines, then apply online in minutes with …[Read more](https://www.bing.com/ck/a?!&&p=c501841dd6b7b1c0ab2aeceb6fb3b97cd356ba9404ce45458762357339255853JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL29ubGluZS1hcHBsaWNhdGlvbi1mb3Jt&ntb=1) 4. ## [Track **scholarship application status | Buddy4Study**](https://www.bing.com/ck/a?!&&p=988e4ad994f53f649ab8ba3efad4b465099863fef8f4b0fc93b26dcdb9caab6aJm
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name Track **scholarship application status | Buddy4Study**
+State National
+Education any
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Rs.6
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/ck/a?!&&p=988e4ad994f53f649ab8ba3efad4b465099863fef8f4b0fc93b26dcdb9caab6aJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL215cHJvZmlsZS9hcHBsaWNhdGlvbi1zdGF0dXM&ntb=1
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Buddy4Study scholarships. Snippet: [Track **scholarship application status | Buddy4Study**](https://www.bing.com/ck/a?!&&p=988e4ad994f53f649ab8ba3efad4b465099863fef8f4b0fc93b26dcdb9caab6aJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL215cHJvZmlsZS9hcHBsaWNhdGlvbi1zdGF0dXM&ntb=1) Check your current scholarship application status on Buddy4Study here. 5. ## [Scholarship portal for Indian students | Find online ... - **Buddy4Study**](https://www.bing.com/ck/a?!&&p=cd2f65a4252463a0b4050769f7f4e932e0b9993ffc58dd619ad6e740850e6fcfJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL2xvZ2lu&ntb=1) Buddy4Study is India's largest scholarship platform which connects scholarship providers with seekers. 6. ## [Video Interaction](https://www.bing.com/ck/a?!&&p=064045911728c5689d43
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name Scholarship portal for Indian students | Find online ... - **Buddy4Study**
+State National
+Education any
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Rs.6
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/ck/a?!&&p=cd2f65a4252463a0b4050769f7f4e932e0b9993ffc58dd619ad6e740850e6fcfJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL2xvZ2lu&ntb=1
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Buddy4Study scholarships. Snippet: [Scholarship portal for Indian students | Find online ... - **Buddy4Study**](https://www.bing.com/ck/a?!&&p=cd2f65a4252463a0b4050769f7f4e932e0b9993ffc58dd619ad6e740850e6fcfJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly93d3cuYnVkZHk0c3R1ZHkuY29tL2xvZ2lu&ntb=1) Buddy4Study is India's largest scholarship platform which connects scholarship providers with seekers. 6. ## [Video Interaction](https://www.bing.com/ck/a?!&&p=064045911728c5689d43cc570173fe3d5841d510ae6ffa021a33a81081b5f4e8JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly92aWRlby1hcHAuYnVkZHk0c3R1ZHkuY29tLw&ntb=1) You're one step closer to your scholarship! Log in and submit your video response within the deadline. 7. ## [Scholarships for indian students](https://www.bing.com/ck/a?!&&p=7c20bfc23b874d350abe23e54ca802bdb62f9e5
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name Video Interaction
+State National
+Education any
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/ck/a?!&&p=064045911728c5689d43cc570173fe3d5841d510ae6ffa021a33a81081b5f4e8JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly92aWRlby1hcHAuYnVkZHk0c3R1ZHkuY29tLw&ntb=1
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Buddy4Study scholarships. Snippet: [Video Interaction](https://www.bing.com/ck/a?!&&p=064045911728c5689d43cc570173fe3d5841d510ae6ffa021a33a81081b5f4e8JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly92aWRlby1hcHAuYnVkZHk0c3R1ZHkuY29tLw&ntb=1) You're one step closer to your scholarship! Log in and submit your video response within the deadline. 7. ## [Scholarships for indian students](https://www.bing.com/ck/a?!&&p=7c20bfc23b874d350abe23e54ca802bdb62f9e5df090410f42cefa79ae9044c0JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly9hcHAuYnVkZHk0c3R1ZHkuY29tLw&ntb=1) Beyond scholarships, Buddy4Study offers a variety of educational resources, including articles, videos, and tools related to academic …[Read more](https://www.bing.com/ck/a?!&&p=7c20bfc23b874d350abe23e54ca802bdb62f9e5df090410f42cefa79ae9044c0JmltdHM9MTc5NjUxNTIwMA&
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name Scholarships for indian students
+State National
+Education any
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/ck/a?!&&p=7c20bfc23b874d350abe23e54ca802bdb62f9e5df090410f42cefa79ae9044c0JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly9hcHAuYnVkZHk0c3R1ZHkuY29tLw&ntb=1
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Buddy4Study scholarships. Snippet: [Scholarships for indian students](https://www.bing.com/ck/a?!&&p=7c20bfc23b874d350abe23e54ca802bdb62f9e5df090410f42cefa79ae9044c0JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly9hcHAuYnVkZHk0c3R1ZHkuY29tLw&ntb=1) Beyond scholarships, Buddy4Study offers a variety of educational resources, including articles, videos, and tools related to academic …[Read more](https://www.bing.com/ck/a?!&&p=7c20bfc23b874d350abe23e54ca802bdb62f9e5df090410f42cefa79ae9044c0JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly9hcHAuYnVkZHk0c3R1ZHkuY29tLw&ntb=1) 8. ## [**Buddy4Study**](https://www.bing.com/ck/a?!&&p=9549dc001b9d003a4108111f7e63d47cf4ec907988b40f39c6e45fef0b8821ecJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly9zbXMuYnVkZHk0c3R1ZHkuY29tLw&ntb=1) Si
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name **Buddy4Study**
+State National
+Education any
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/ck/a?!&&p=9549dc001b9d003a4108111f7e63d47cf4ec907988b40f39c6e45fef0b8821ecJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly9zbXMuYnVkZHk0c3R1ZHkuY29tLw&ntb=1
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Buddy4Study scholarships. Snippet: [**Buddy4Study**](https://www.bing.com/ck/a?!&&p=9549dc001b9d003a4108111f7e63d47cf4ec907988b40f39c6e45fef0b8821ecJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly9zbXMuYnVkZHk0c3R1ZHkuY29tLw&ntb=1) Sign in to Buddy4Study to access scholarships, education loans, and support programs for students seeking financial aid for their …[Read more](https://www.bing.com/ck/a?!&&p=9549dc001b9d003a4108111f7e63d47cf4ec907988b40f39c6e45fef0b8821ecJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly9zbXMuYnVkZHk0c3R1ZHkuY29tLw&ntb=1) 9. ## [Welcome Back! - partners.**buddy4study**.com](https://www.bing.com/ck/a?!&&p=bb9e6ca7b06887c6e6742280fbd1460168bcf00839b74d46e2572da32f823d4dJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=12e066d6-e015-6739-3023-7ef1e1a766a2&u=a1aHR0cHM6Ly9wYXJ0bmVycy5idWRkeTRzdHVkeS5jb
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name :gov.in%20OR%20site:nic.in%20OR%20site:ac.in%20OR%20site:scholarships.gov.in%20OR%20site:aicte-india.org%20OR%20site:ugc.gov.in%20OR%20site:
+State National
+Education degree, engineering
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.google.com/
+Source google.com
+Eligibility Auto-discovered from Jina Google mirror. Verify provider page/PDF before publishing. Seed: Vidyasaarathi scholarships. Snippet: :gov.in%20OR%20site:nic.in%20OR%20site:ac.in%20OR%20site:scholarships.gov.in%20OR%20site:aicte-india.org%20OR%20site:ugc.gov.in%20OR%20site:buddy4study.com%20OR%20site:vidyasaarathi.co.in%20OR%20site:ffe.org Final URL: https://www.google.com/ Markdown Content: [About](https://about.google/?fg=1&utm_source=google-US&utm_medium=referral&utm_campaign=hp-header)[Store](https://store.google.com/US?utm_source=hp_header&utm_medium=google_ooo&utm_campaign=GS100042&hl=en-US) [Gmail](https://mail.google.com/mail/) [Images](https://www.google.com/imghp?hl=en) [](https://www.google.com/intl/en/about/products) [Sign in](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/&ec=futura_exp_og_so_72776762_e) ![Image 1: Seasonal Holidays 2026](https://www.google.com/logos/doodles/2026/seasonal-holidays-2026-6753651837111024.2-law.gif) What's on your mind? Waiting...S
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name 0site:scholarships.gov.in%20OR%20site:aicte-india.org%20OR%20site:ugc.gov.in%20OR%20site:buddy4study.com%20OR%20site:vidyasaarathi.co.in%20O
+State National
+Education degree, engineering
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://about.google/?fg=1&utm_source=google-US&utm_medium=referral&utm_campaign=hp-header
+Source about.google
+Eligibility Auto-discovered from Jina Google mirror. Verify provider page/PDF before publishing. Seed: Vidyasaarathi scholarships. Snippet: 0site:scholarships.gov.in%20OR%20site:aicte-india.org%20OR%20site:ugc.gov.in%20OR%20site:buddy4study.com%20OR%20site:vidyasaarathi.co.in%20OR%20site:ffe.org Final URL: https://www.google.com/ Markdown Content: [About]( https://about.google/?fg=1&utm_source=google-US&utm_medium=referral&utm_campaign=hp-header)[Store](https://store.google.com/US?utm_source=hp_header&utm_medium=google_ooo&utm_campaign=GS100042&hl=en-US) [Gmail](https://mail.google.com/mail/) [Images](https://www.google.com/imghp?hl=en) [](https://www.google.com/intl/en/about/products) [Sign in](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/&ec=futura_exp_og_so_72776762_e) ![Image 1: Seasonal Holidays 2026](https://www.google.com/logos/doodles/2026/seasonal-holidays-2026-6753651837111024.2-law.gif) What's on your mind? Waiting...Speak now Listening...Didn't get that. Try again Pl
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name All
+State National
+Education degree, engineering, medical
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/?scope=web&FORM=HDRSC1
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Foundation For Excellence scholarship. Snippet: [All](https://www.bing.com/?scope=web&FORM=HDRSC1) * [AI Mode](https://www.bing.com/copilotsearch?q=Foundation+For+Excellence+scholarship+India+engineering+medical+students+National+any+engineering+medical+degree+scholarship+guidelines+notification+scheme+site%3agov.in+OR+site%3anic.in+OR+site%3aac.in+OR+site%3ascholarships.gov.in+OR+site%3aaicte-india.org+OR+site%3augc.gov.in+OR+site%3abuddy4study.com+OR+site%3avidyasaarathi.co.in+OR+site%3affe.org&FORM=CSSCOP) * [Web Mode](https://www.bing.com/ck/a?!&&p=500b0275469e6b298717e489f8f7b3aaf8ee7a104150b244dc6525bd712e6f09JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=0dbbfe02-7a8e-656b-13b1-e6257b876479&u=a1L3NlYXJjaD9xPUZvdW5kYXRpb24rRm9yK0V4Y2VsbGVuY2Urc2Nob2xhcnNoaXArSW5kaWErZW5naW5lZXJpbmcrbWVkaWNhbCtzdHVkZW50cytOYXRpb25hbCthbnkrZW5naW5lZXJpbmcrbWVkaWNhbCtkZWdyZWUrc2Nob2xhcnNoaXArZ3VpZGVsaW5lcytub3RpZmljYXRpb24rc2NoZW1lK3NpdGUlM2Fnb
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name Amazon.com: **Foundation**
+State National
+Education degree, engineering, medical
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/ck/a?!&&p=45803a715a2673ddbcc6f62092f7666dd6291831adec81a491d13b30a99ffce7JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=0dbbfe02-7a8e-656b-13b1-e6257b876479&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9mb3VuZGF0aW9uL3M_az1mb3VuZGF0aW9u&ntb=1
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Foundation For Excellence scholarship. Snippet: [Amazon.com: **Foundation**](https://www.bing.com/ck/a?!&&p=45803a715a2673ddbcc6f62092f7666dd6291831adec81a491d13b30a99ffce7JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=0dbbfe02-7a8e-656b-13b1-e6257b876479&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9mb3VuZGF0aW9uL3M_az1mb3VuZGF0aW9u&ntb=1) Weightless baked foundation; color-correcting to even tone. Made for mature skin, natural finish, made in Italy. Each year, thousands …[Read more](https://www.bing.com/ck/a?!&&p=45803a715a2673ddbcc6f62092f7666dd6291831adec81a491d13b30a99ffce7JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=0dbbfe02-7a8e-656b-13b1-e6257b876479&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9mb3VuZGF0aW9uL3M_az1mb3VuZGF0aW9u&ntb=1) 11. #### Pagination * [1](https://www.bing.com/search?q=Foundation%20For%20Excellence%20scholarship%20India%20engineering%20medical%20students%20National%20any%20engineering%20medical%20degree%20scholars
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name Terms
+State National
+Education degree, engineering, medical
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/ck/a?!&&p=06f022be61fd742103c5d6637b905b1ba78475ef9c89e00a4f2f4c6974f95c18JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=0dbbfe02-7a8e-656b-13b1-e6257b876479&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Foundation For Excellence scholarship. Snippet: [Terms](https://www.bing.com/ck/a?!&&p=06f022be61fd742103c5d6637b905b1ba78475ef9c89e00a4f2f4c6974f95c18JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=0dbbfe02-7a8e-656b-13b1-e6257b876479&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1) Content was generated with AI. [Learn more](https://www.bing.com/ck/a?!&&p=b86c2526abf0fccc8f13d6477a36ba1088717ed4c6d353e98f1c824895ae742eJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=0dbbfe02-7a8e-656b-13b1-e6257b876479&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZDE4ZmM4MTUtYWMzNy00NzIzLWJjNjctOTIyOWNlM2ViNmEzPw&ntb=1) [](https://www.bing.com/copilotsearch?q=Foundation%20For%20Excellence%20scholarship%20India%20engineering%20medical%20students%20National%20any%20engineering%20medical%20degree%20scholarship%20guidelines%20notification%20scheme%20site:gov.in%20OR%20site:nic.in%2
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name Learn more
+State National
+Education degree, engineering, medical
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/ck/a?!&&p=b86c2526abf0fccc8f13d6477a36ba1088717ed4c6d353e98f1c824895ae742eJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=0dbbfe02-7a8e-656b-13b1-e6257b876479&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZDE4ZmM4MTUtYWMzNy00NzIzLWJjNjctOTIyOWNlM2ViNmEzPw&ntb=1
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Foundation For Excellence scholarship. Snippet: [Learn more](https://www.bing.com/ck/a?!&&p=b86c2526abf0fccc8f13d6477a36ba1088717ed4c6d353e98f1c824895ae742eJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=0dbbfe02-7a8e-656b-13b1-e6257b876479&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZDE4ZmM4MTUtYWMzNy00NzIzLWJjNjctOTIyOWNlM2ViNmEzPw&ntb=1) [](https://www.bing.com/copilotsearch?q=Foundation%20For%20Excellence%20scholarship%20India%20engineering%20medical%20students%20National%20any%20engineering%20medical%20degree%20scholarship%20guidelines%20notification%20scheme%20site:gov.in%20OR%20site:nic.in%20OR%20site:ac.in%20OR%20site:scholarships.gov.in%20OR%20site:aicte-india.org%20OR%20site:ugc.gov.in%20OR%20site:buddy4study.com%20OR%20site:vidyasaarathi.co.in%20OR%20site:ffe.org&form=CSBSBX) [All](https://www.bing.com/search?q=Foundation+For+Excellence+scholarship+India+engineering+medic
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name te:aicte-india.org%20OR%20site:ugc.gov.in%20OR%20site:buddy4study.com%20OR%20site:vidyasaarathi.co.in%20OR%20site:ffe.org&toHttps=1&redig=9D
+State National
+Education degree, engineering, medical
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/?FORM=Z9FD1
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Foundation For Excellence scholarship. Snippet: te:aicte-india.org%20OR%20site:ugc.gov.in%20OR%20site:buddy4study.com%20OR%20site:vidyasaarathi.co.in%20OR%20site:ffe.org&toHttps=1&redig=9D8E7855C45A4297BE9C8C4408B82347&rdr=1&rdrig=3F04CF1EB93F437F9CEDB959041296DE#)[]( https://www.bing.com/?FORM=Z9FD1) [](https://www.bing.com/search?q=Foundation%20For%20Excellence%20scholarship%20India%20engineering%20medical%20students%20National%20any%20engineering%20medical%20degree%20scholarship%20guidelines%20notification%20scheme%20site:gov.in%20OR%20site:nic.in%20OR%20site:ac.in%20OR%20site:scholarships.gov.in%20OR%20site:aicte-india.org%20OR%20site:ugc.gov.in%20OR%20site:buddy4study.com%20OR%20site:vidyasaarathi.co.in%20OR%20site:ffe.org&toHttps=1&redig=9D8E7855C45A4297BE9C8C4408B82347&rdr=1&rdrig=3F04CF1EB93F437F9CEDB959041296DE) [](javascript:void(0))[![Image 1: Profile Picture](blob:http://localhost/c204bf19f78776c25e5ce1a602bee57e)](javascr
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name buddy4study.com%20OR%20site:vidyasaarathi.co.in%20OR%20site:ffe.org&toHttps=1&redig=9D8E7855C45A4297BE9C8C4408B82347&rdr=1&rdrig=3F04CF1EB93
+State National
+Education degree, engineering, medical
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link http://localhost/c204bf19f78776c25e5ce1a602bee57e
+Source localhost
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Foundation For Excellence scholarship. Snippet: buddy4study.com%20OR%20site:vidyasaarathi.co.in%20OR%20site:ffe.org&toHttps=1&redig=9D8E7855C45A4297BE9C8C4408B82347&rdr=1&rdrig=3F04CF1EB93F437F9CEDB959041296DE) [](javascript:void(0))[![Image 1: Profile Picture](blob: http://localhost/c204bf19f78776c25e5ce1a602bee57e)](javascript:void(0)) * [All](https://www.bing.com/?scope=web&FORM=HDRSC1) * [AI Mode](https://www.bing.com/copilotsearch?q=Foundation+For+Excellence+scholarship+India+engineering+medical+students+National+any+engineering+medical+degree+scholarship+guidelines+notification+scheme+site%3agov.in+OR+site%3anic.in+OR+site%3aac.in+OR+site%3ascholarships.gov.in+OR+site%3aaicte-india.org+OR+site%3augc.gov.in+OR+site%3abuddy4study.com+OR+site%3avidyasaarathi.co.in+OR+site%3affe.org&FORM=CSSCOP) * [Web Mode](https://www.bing.com/ck/a?!&&p=500b0275469e6b298717e489f8f7b3aaf8ee7a104150b244dc6525bd712e6f09JmltdHM9MTc5NjUxNTIwMA&ptn=3&ve
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name Read more
+State Rajasthan
+Education degree
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/ck/a?!&&p=67360e9094a41d903a000ff6f279c2b7b29b0f2c52fb7d5fe90355bb1b465763JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=10516d26-c57a-64f0-016d-7501c45f65ca&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vcGxhY2UvUmFqYXN0aGFu&ntb=1
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Rajasthan scholarships. Snippet: [Read more](https://www.bing.com/ck/a?!&&p=67360e9094a41d903a000ff6f279c2b7b29b0f2c52fb7d5fe90355bb1b465763JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=10516d26-c57a-64f0-016d-7501c45f65ca&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vcGxhY2UvUmFqYXN0aGFu&ntb=1) 3. ## [**Rajasthan** State Portal | Government of **Rajasthan**](https://www.bing.com/ck/a?!&&p=1cb955762721bb5c39036dd0ef4355ba57091c979f9af2df36b4f47af5fcf0cfJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=10516d26-c57a-64f0-016d-7501c45f65ca&u=a1aHR0cHM6Ly9yYWphc3RoYW4uZ292LmluLw&ntb=1) Official Rajasthan State Portal providing information on government departments, schemes, services, tenders, notifications, tourism, …[Read more](https://www.bing.com/ck/a?!&&p=1cb955762721bb5c39036dd0ef4355ba57091c979f9af2df36b4f47af5fcf0cfJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=10516d26-c57a-64f0-016d-7501c45f65ca&u=a1aHR0cHM6Ly9yYWphc3
+Income note Verify income rules on provider/official portal.
+---
+Scholarship Name **Rajasthan** State Portal | Government of **Rajasthan**
+State Rajasthan
+Education degree
+Categories general, sc, st, obc, ews, minority
+Gender any
+Amount Varies as per official rules
+Income limit 0
+Deadline date 
+Official link https://www.bing.com/ck/a?!&&p=1cb955762721bb5c39036dd0ef4355ba57091c979f9af2df36b4f47af5fcf0cfJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=10516d26-c57a-64f0-016d-7501c45f65ca&u=a1aHR0cHM6Ly9yYWphc3RoYW4uZ292LmluLw&ntb=1
+Source bing.com
+Eligibility Auto-discovered from Jina Bing mirror. Verify provider page/PDF before publishing. Seed: Rajasthan scholarships. Snippet: [**Rajasthan** State Portal | Government of **Rajasthan**](https://www.bing.com/ck/a?!&&p=1cb955762721bb5c39036dd0ef4355ba57091c979f9af2df36b4f47af5fcf0cfJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=10516d26-c57a-64f0-016d-7501c45f65ca&u=a1aHR0cHM6Ly9yYWphc3RoYW4uZ292LmluLw&ntb=1) Official Rajasthan State Portal providing information on government departments, schemes, services, tenders, notifications, tourism, …[Read more](https://www.bing.com/ck/a?!&&p=1cb955762721bb5c39036dd0ef4355ba57091c979f9af2df36b4f47af5fcf0cfJmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=10516d26-c57a-64f0-016d-7501c45f65ca&u=a1aHR0cHM6Ly9yYWphc3RoYW4uZ292LmluLw&ntb=1) 4. ## [**Rajasthan** - Home - Apna Khata](https://www.bing.com/ck/a?!&&p=adbad25faef0a4f5073fee5ceb3e90e5907aea1b5f356ba8b403720aebad5987JmltdHM9MTc5NjUxNTIwMA&ptn=3&ver=2&hsh=4&fclid=10516d26-c57a-64f0-016d-7501c45f65ca&u=a1aHR0cHM6Ly9hcG5h
 Income note Verify income rules on provider/official portal.
