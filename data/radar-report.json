@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T13:58:46.849Z",
-  "date": "2026-12-07",
+  "generatedAt": "2026-12-08T14:46:03.725Z",
+  "date": "2026-12-08",
   "mode": "auto-check-and-write",
   "firestore": {
     "enabled": true,
@@ -15,31 +15,31 @@
       "source": "National Scholarship Portal",
       "found": 18,
       "errors": 0,
-      "ms": 5606
+      "ms": 5688
     },
     {
       "source": "AICTE Official Site",
       "found": 1,
       "errors": 1,
-      "ms": 570
+      "ms": 661
     },
     {
       "source": "AP Jnanabhumi",
       "found": 1,
       "errors": 1,
-      "ms": 10009
+      "ms": 10023
     },
     {
       "source": "Telangana ePASS",
       "found": 1,
       "errors": 1,
-      "ms": 389
+      "ms": 270
     },
     {
       "source": "UGC Official Site",
       "found": 5,
       "errors": 0,
-      "ms": 6513
+      "ms": 7604
     }
   ],
   "totals": {
@@ -193,7 +193,7 @@
     {
       "name": "National Scholarship Portal Scholarship Update",
       "sourceName": "National Scholarship Portal",
-      "sourceUrl": "https://scholarships.gov.in/Institutes",
+      "sourceUrl": "https://scholarships.gov.in/Institute",
       "state": "andhra-pradesh",
       "deadlineDate": "",
       "decision": "skipDuplicate",
@@ -420,7 +420,7 @@
       "sourceName": "UGC Official Site",
       "sourceUrl": "https://www.ugc.gov.in/Home/student_Corner",
       "state": "andhra-pradesh",
-      "deadlineDate": "2026-12-07",
+      "deadlineDate": "2026-12-08",
       "decision": "skipDuplicate",
       "confidence": 100,
       "issues": [
@@ -435,7 +435,7 @@
       "sourceName": "UGC Official Site",
       "sourceUrl": "https://www.ugc.gov.in/Home/student_Corner",
       "state": "andhra-pradesh",
-      "deadlineDate": "2026-12-07",
+      "deadlineDate": "2026-12-08",
       "decision": "skipDuplicate",
       "confidence": 100,
       "issues": [
@@ -450,7 +450,7 @@
       "sourceName": "UGC Official Site",
       "sourceUrl": "https://scholarship.canarabank.bank.in/",
       "state": "andhra-pradesh",
-      "deadlineDate": "2026-12-07",
+      "deadlineDate": "2026-12-08",
       "decision": "review",
       "confidence": 78,
       "issues": [
