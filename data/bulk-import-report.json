@@ -1,31 +1,49 @@
 {
-  "generatedAt": "2026-12-08T13:43:07.984Z",
+  "generatedAt": "2026-12-09T15:32:05.161Z",
   "mode": "import",
   "importMode": "auto_active",
   "sourcePack": "all",
   "sourcePackLabel": "All Packs",
   "collection": "scholarships",
-  "added": 1,
-  "updated": 54,
+  "added": 3,
+  "updated": 35,
   "skipped": 0,
   "failed": 0,
   "activeCandidates": 0,
-  "draftCandidates": 55,
+  "draftCandidates": 38,
   "autoPublishThreshold": 85,
   "secretStatus": {
     "firebaseServiceAccount": "present",
     "firebaseProjectId": "using-service-account-project"
   },
-  "explainer": "Import finished. Added 1, refreshed 54, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 55.",
-  "feedGeneratedAt": "2026-12-08T13:41:54.686Z",
+  "explainer": "Import finished. Added 3, refreshed 35, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 38.",
+  "feedGeneratedAt": "2026-12-09T15:31:27.255Z",
   "imported": [
     {
-      "id": "auto_1fko8jk",
-      "name": "https://www.bing.com/search?q=Andhra%20Pradesh%20Jnanabhumi%20scholarship%20students%20scholarship%20official%20trusted%",
-      "link": "https://www.bing.com/ck/a?!&&p=0f4a739b43b6652a7e4c1d036ded7d9e939c4eef92a60aae0985b2d279697f75JmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=1e0ba1d2-400d-6e96-2377-b9fb41356fb7&u=a1aHR0cHM6Ly9tLmFuZGhyYWp5b3RoeS5jb20v&ntb=1",
+      "id": "auto_gm013r",
+      "name": "Wisconsin Legislature: 39.44",
+      "link": "https://www.bing.com/ck/a?!&&p=c52d7f232bbc72f8e499e8c4839a46eadbeec0b4607d3ae52845af045ceea163JmltdHM9MTc5Njc3NDQwMA&ptn=3&ver=2&hsh=4&fclid=23ef5433-6335-6b92-1509-4c1962346a1d&u=a1aHR0cHM6Ly9kb2NzLmxlZ2lzLndpc2NvbnNpbi5nb3Yvc3RhdHV0ZXMvc3RhdHV0ZXMvMzkvSUlJLzQ0&ntb=1",
       "status": "draft",
       "sourcePack": "all",
-      "aiConfidence": 42,
+      "aiConfidence": 52,
+      "sourceTrust": "review"
+    },
+    {
+      "id": "auto_d7e5ni",
+      "name": "Wisconsin Legislature: 252.14",
+      "link": "https://www.bing.com/ck/a?!&&p=3f1be80f2ab0849ce7fad6fea7f497b965c4779757c34124b96fd6df976c889fJmltdHM9MTc5Njc3NDQwMA&ptn=3&ver=2&hsh=4&fclid=23ef5433-6335-6b92-1509-4c1962346a1d&u=a1aHR0cHM6Ly9kb2NzLmxlZ2lzLndpc2NvbnNpbi5nb3Yvc3RhdHV0ZXMvc3RhdHV0ZXMvMjUyLzE0&ntb=1",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 52,
+      "sourceTrust": "review"
+    },
+    {
+      "id": "auto_1mntrb2",
+      "name": "**Wisconsin** Legislature: **Chapter 16**",
+      "link": "https://www.bing.com/ck/a?!&&p=b1d4d6c59e5b9dbe76415abd48cd37461e546e4aa79d1c666202fe27ce2748b9JmltdHM9MTc5Njc3NDQwMA&ptn=3&ver=2&hsh=4&fclid=23ef5433-6335-6b92-1509-4c1962346a1d&u=a1aHR0cHM6Ly9kb2NzLmxlZ2lzLndpc2NvbnNpbi5nb3Yvc3RhdHV0ZXMvc3RhdHV0ZXMvMTY&ntb=1",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 52,
       "sourceTrust": "review"
     }
   ],
@@ -169,89 +187,9 @@
     {
       "id": "auto_14fgt6u",
       "name": "Home | Federal **Student** Aid",
-      "link": "https://www.bing.com/ck/a?!&&p=3114e6f4fc8eb96611e917f9e1eb0785a35f03dc9dfb727034f199e5d962c9b0JmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=1b906f35-cb85-625d-1b09-771cca3563b7&u=a1aHR0cHM6Ly9zdHVkZW50YWlkLmdvdi8&ntb=1",
+      "link": "https://www.bing.com/ck/a?!&&p=269b858b0fae9d4e8869d1a317c88457a9f2590ae1bba508786f8b4befd8df9eJmltdHM9MTc5Njc3NDQwMA&ptn=3&ver=2&hsh=4&fclid=32160bfe-b5be-68a4-0449-13d4b47869cb&u=a1aHR0cHM6Ly9zdHVkZW50YWlkLmdvdi8&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_1j21ybu",
-      "name": "Image 7: Drop an image here",
-      "link": "https://r.bing.com/rp/UusW4P7f5q9mXctgEuZhyIziufA.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_1b5oeld",
-      "name": "Image 8: Drop an image here",
-      "link": "https://r.bing.com/rp/4A9D07RlW6M7gPmPQQydX3khDJc.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_1lwf3wj",
-      "name": "Image 9",
-      "link": "https://r.bing.com/rp/OHA5u4HW70mLbGkOE41WRDXcYTY.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_1c8fj3k",
-      "name": "Image 10: paste image link to search",
-      "link": "https://r.bing.com/rp/UzLAW1Q1WOatPD4L3XbeKD9b0Lg.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_1ewimyc",
-      "name": "Flights",
-      "link": "https://www.bing.com/ck/a?!&&p=ed8eb3c5fb27481754b4d7015312fcd80419914cbf9cfe63cb1e44956a88e9fbJmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=1e0ba1d2-400d-6e96-2377-b9fb41356fb7&u=a1L3RyYXZlbC9zZWFyY2g_cT1BbmRocmErUHJhZGVzaCtKbmFuYWJodW1pK3NjaG9sYXJzaGlwK3N0dWRlbnRzK3NjaG9sYXJzaGlwK29mZmljaWFsK3RydXN0ZWQrSW5kaWEmbT1mbGlnaHRzJkZPUk09RkJTQ09Q&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_8jf0oi",
-      "name": "AI Mode",
-      "link": "https://www.bing.com/copilotsearch?q=minority+scholarship+students+India+scheme+apply+scholarship+official+trusted+India&FORM=CSSCOP",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_18u2g7k",
-      "name": "Web",
-      "link": "https://www.bing.com/ck/a?!&&p=a3592a51bb9e4fe6a4b7586f57e56eb1f197f81542e55e16a3e83f0d8cf69185JmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=264a8d83-aee1-6509-331f-95aaafc56447&u=a1L3NlYXJjaD9xPW1pbm9yaXR5K3NjaG9sYXJzaGlwK3N0dWRlbnRzK0luZGlhK3NjaGVtZSthcHBseStzY2hvbGFyc2hpcCtvZmZpY2lhbCt0cnVzdGVkK0luZGlhJndlYnNjcD0xJkZPUk09SERSV1ND&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_ai3n9y",
-      "name": "Read more",
-      "link": "https://www.bing.com/ck/a?!&&p=53f7565efa29cc3769b8bdea05c1865e4ce9e44f24f68a2782ab826100fd675fJmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=264a8d83-aee1-6509-331f-95aaafc56447&u=a1aHR0cHM6Ly93d3cuZGljdGlvbmFyeS5jb20vYnJvd3NlL21pbm9yaXR5&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_1uylfjb",
-      "name": "Learn more",
-      "link": "https://www.bing.com/ck/a?!&&p=52deed178bbcebb7f6824b3ec5721fbc33a9c085e243b607888ffc3f57ce07ebJmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=264a8d83-aee1-6509-331f-95aaafc56447&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZDE4ZmM4MTUtYWMzNy00NzIzLWJjNjctOTIyOWNlM2ViNmEzPw&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_ofs0q1",
-      "name": "509-331f-95aaafc56447&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZD",
-      "link": "https://www.bing.com/copilotsearch?q=minority%20scholarship%20students%20India%20scheme%20apply%20scholarship%20official%20trusted%20India&form=CSBSBX",
-      "status": "draft",
-      "reason": "same_url_already_exists",
       "aiConfidence": 52
     },
     {
@@ -263,40 +201,8 @@
       "aiConfidence": 42
     },
     {
-      "id": "auto_187h6st",
-      "name": "Image 4: Close",
-      "link": "https://r.bing.com/rp/fdVZU4ttbw8NDRm6H3I5BW3_vCo.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_1iq8b3c",
-      "name": "Image 5: Close",
-      "link": "https://r.bing.com/rp/4L4QdyjTv0HYE2Ig2ol9eYoqxg8.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_1x5mknk",
-      "name": "Image 6",
-      "link": "https://r.bing.com/rp/Fsa_OI0AplCnVoXGca8ALOo0S0s.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_oncxxh",
-      "name": "%20scholarship%20students%20scholarship%20official%20trusted%20India&toHttps=1&redig=AEF7FAA9E6994160A45A1673962743AD) T",
-      "link": "https://www.bing.com/images",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 42
-    },
-    {
       "id": "auto_1xfm6n7",
-      "name": "6994160A45A1673962743AD) To use Visual Search, enable the camera in this browser [](https://www.bing.com/images) [Reward",
+      "name": "humi%20scholarship%20students%20scholarship%20official%20trusted%20India&toHttps=1&redig=77DF447B2FE54D33AC52F4E72EDBFA1",
       "link": "http://localhost/c204bf19f78776c25e5ce1a602bee57e",
       "status": "draft",
       "reason": "same_url_already_exists",
@@ -321,39 +227,7 @@
     {
       "id": "auto_wzjenc",
       "name": "Images",
-      "link": "https://www.bing.com/ck/a?!&&p=91e03fcabc7355d42d6ce4d97af3c17e529641febd26f730f0f781743b94819bJmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=1e0ba1d2-400d-6e96-2377-b9fb41356fb7&u=a1L2ltYWdlcy9zZWFyY2g_cT1BbmRocmErUHJhZGVzaCtKbmFuYWJodW1pK3NjaG9sYXJzaGlwK3N0dWRlbnRzK3NjaG9sYXJzaGlwK29mZmljaWFsK3RydXN0ZWQrSW5kaWEmRk9STT1IRFJTQzI&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_8w5jnm",
-      "name": "![Image 12: Global web icon",
-      "link": "https://th.bing.com/th/id/ODLS.A2450BEC-5595-40BA-9F13-D9EC6AB74B9F?w=32&h=32&qlt=90&pcl=fffffa&o=6&pid=1.2",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_i7nnt0",
-      "name": "![Image 13: Global web icon",
-      "link": "https://th.bing.com/th/id/ODLS.A2450BEC-5595-40BA-9F13-D9EC6AB74B9F?w=32&h=32&qlt=91&pcl=fffffa&o=6&pid=1.2",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_1a66096",
-      "name": "![Image 16: Global web icon",
-      "link": "https://th.bing.com/th/id/ODLS.A2450BEC-5595-40BA-9F13-D9EC6AB74B9F?w=32&h=32&qlt=94&pcl=fffffa&o=6&pid=1.2",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_1fko8jk",
-      "name": "https://www.bing.com/search?q=Andhra%20Pradesh%20Jnanabhumi%20scholarship%20students%20scholarship%20official%20trusted%",
-      "link": "https://www.bing.com/ck/a?!&&p=5a95bf6151bb837c9dfdb7bc9c3d35c22f048689c0d14b137180df6efe3991daJmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=1e0ba1d2-400d-6e96-2377-b9fb41356fb7&u=a1aHR0cHM6Ly93d3cuZ3JlYXRhbmRocmEuY29tLw&ntb=1",
+      "link": "https://www.bing.com/ck/a?!&&p=a4cc3faef1d48fe561385cf58c6047e70d84060ee6045f0f3519adf17aa77f9fJmltdHM9MTc5Njc3NDQwMA&ptn=3&ver=2&hsh=4&fclid=2abb1e24-2f7a-65d3-2055-060e2e8364ee&u=a1L2ltYWdlcy9zZWFyY2g_cT1BbmRocmErUHJhZGVzaCtKbmFuYWJodW1pK3NjaG9sYXJzaGlwK3N0dWRlbnRzK3NjaG9sYXJzaGlwK29mZmljaWFsK3RydXN0ZWQrSW5kaWEmRk9STT1IRFJTQzI&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 42
@@ -361,7 +235,7 @@
     {
       "id": "auto_1uc0we",
       "name": "Some results have been removed",
-      "link": "https://www.bing.com/ck/a?!&&p=f3f3477886e013625adb1370d3a8ea39f0d0ec9478f1a1207ae986660b1d248eJmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=1e0ba1d2-400d-6e96-2377-b9fb41356fb7&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9NjE3MzUw&ntb=1",
+      "link": "https://www.bing.com/ck/a?!&&p=9635e637b2e77086fe9a8bcefbed8530415718996b29df663f27f0c8a0a92962JmltdHM9MTc5Njc3NDQwMA&ptn=3&ver=2&hsh=4&fclid=2abb1e24-2f7a-65d3-2055-060e2e8364ee&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9NjE3MzUw&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 42
@@ -369,7 +243,7 @@
     {
       "id": "auto_dk6lb5",
       "name": "Privacy",
-      "link": "https://www.bing.com/ck/a?!&&p=8c824398d785b867cff6edd67ba008acb2d0b1270a289b783729f1a59e6605e6JmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=1e0ba1d2-400d-6e96-2377-b9fb41356fb7&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+      "link": "https://www.bing.com/ck/a?!&&p=4c70c2da23d4e71c74c2551c8543cc93efc1ba6b7e8117abf7b25f30f07a94e8JmltdHM9MTc5Njc3NDQwMA&ptn=3&ver=2&hsh=4&fclid=2abb1e24-2f7a-65d3-2055-060e2e8364ee&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 42
@@ -377,31 +251,71 @@
     {
       "id": "auto_1uylfjb",
       "name": "Learn more",
-      "link": "https://www.bing.com/ck/a?!&&p=c1028f964ea8637ce4713581d91e9ed51923f08a1c19bf7f5cad57e241df6f8bJmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=1e0ba1d2-400d-6e96-2377-b9fb41356fb7&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZDE4ZmM4MTUtYWMzNy00NzIzLWJjNjctOTIyOWNlM2ViNmEzPw&ntb=1",
+      "link": "https://www.bing.com/ck/a?!&&p=9973014ea9709efdbd6f87d2a24aebf1495665c4847dd42fd20c9b344f8ea6c8JmltdHM9MTc5Njc3NDQwMA&ptn=3&ver=2&hsh=4&fclid=2abb1e24-2f7a-65d3-2055-060e2e8364ee&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZDE4ZmM4MTUtYWMzNy00NzIzLWJjNjctOTIyOWNlM2ViNmEzPw&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 42
     },
     {
       "id": "auto_mqw0fp",
-      "name": "tps://www.bing.com/search?q=Andhra%20Pradesh%20Jnanabhumi%20scholarship%20students%20scholarship%20official%20trusted%20",
+      "name": "5d3-2055-060e2e8364ee&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZD",
       "link": "https://www.bing.com/copilotsearch?q=Andhra%20Pradesh%20Jnanabhumi%20scholarship%20students%20scholarship%20official%20trusted%20India&form=CSBSBX",
       "status": "draft",
       "reason": "same_url_already_exists",
       "aiConfidence": 42
     },
     {
-      "id": "auto_pxn9gp",
-      "name": "**Telangana** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=f8886b56d177ac4fc53276593df1a80515db0ada0bcc3965d3e2a583cb7af3dbJmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=0d05f6ff-8044-6ccc-03a7-eed681d46d4a&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvVGVsYW5nYW5h&ntb=1",
+      "id": "auto_8jf0oi",
+      "name": "AI Mode",
+      "link": "https://www.bing.com/copilotsearch?q=Telangana+ePASS+scholarship+students+scholarship+official+trusted+India&FORM=CSSCOP",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 42
     },
     {
+      "id": "auto_d1x811",
+      "name": "Web Mode",
+      "link": "https://www.bing.com/ck/a?!&&p=25b01320e2c16d12b6ae8f1e0429d9041ddfc4ba07e0b97034b1e1e6e348f573JmltdHM9MTc5Njc3NDQwMA&ptn=3&ver=2&hsh=4&fclid=1dee662b-d3d4-64bd-3d01-7e01d2056535&u=a1L3NlYXJjaD9xPVRlbGFuZ2FuYStlUEFTUytzY2hvbGFyc2hpcCtzdHVkZW50cytzY2hvbGFyc2hpcCtvZmZpY2lhbCt0cnVzdGVkK0luZGlhJndlYnNjcD0xJkZPUk09SERSV1ND&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1uc0we",
+      "name": "Some results have been removed",
+      "link": "https://www.bing.com/ck/a?!&&p=6d0a64916863dd148741918867341ae1ee4f8f7785aeedec0325a08b431cb868JmltdHM9MTc5Njc3NDQwMA&ptn=3&ver=2&hsh=4&fclid=1dee662b-d3d4-64bd-3d01-7e01d2056535&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9NjE3MzUw&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_dk6lb5",
+      "name": "Privacy",
+      "link": "https://www.bing.com/ck/a?!&&p=1357d5086f193347a2a00278a34602c2b5e9555c33224db967a308b691e3842dJmltdHM9MTc5Njc3NDQwMA&ptn=3&ver=2&hsh=4&fclid=1dee662b-d3d4-64bd-3d01-7e01d2056535&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1uylfjb",
+      "name": "Learn more",
+      "link": "https://www.bing.com/ck/a?!&&p=c8927ba8419f9027322b893330781e934beb59c10b61a9d91d170f1e515a1ab3JmltdHM9MTc5Njc3NDQwMA&ptn=3&ver=2&hsh=4&fclid=1dee662b-d3d4-64bd-3d01-7e01d2056535&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZDE4ZmM4MTUtYWMzNy00NzIzLWJjNjctOTIyOWNlM2ViNmEzPw&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1t3hy4y",
+      "name": "4bd-3d01-7e01d2056535&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZD",
+      "link": "https://www.bing.com/copilotsearch?q=Telangana%20ePASS%20scholarship%20students%20scholarship%20official%20trusted%20India&form=CSBSBX",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
       "id": "auto_1lwoa31",
       "name": "**South Carolina** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=95ab4cfaa132e292068f6a4a72baa7dbd9f099362a7d2075f460576ff4bad5e5JmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=1dc462d5-feed-67dc-0986-7afcffdd66d3&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvU291dGhfQ2Fyb2xpbmE&ntb=1",
+      "link": "https://www.bing.com/ck/a?!&&p=f76a69a132067c40c05858da980dd26efc15544f5722c88d8ef0269c6f2d7420JmltdHM9MTc5Njc3NDQwMA&ptn=3&ver=2&hsh=4&fclid=1c8b8bac-d2d1-6a85-2a3b-9386d3646bca&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvU291dGhfQ2Fyb2xpbmE&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 42
@@ -409,58 +323,10 @@
     {
       "id": "auto_1a9dgai",
       "name": "**Girl** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=567a2bca71b72f5481b62e2dc2712ff6fb78192c8935a3e1e726fdb3b9a7e208JmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=320f1a31-f7e2-6ff5-3448-0218f6856e35&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvR2lybA&ntb=1",
+      "link": "https://www.bing.com/ck/a?!&&p=eaa563dd68f9401fcbd73cee9445ebdf8069e2ab947af673c0a666979473b2d6JmltdHM9MTc5Njc3NDQwMA&ptn=3&ver=2&hsh=4&fclid=1bbd5b63-ae94-6dc0-2456-4349af2e6ced&u=a1aHR0cHM6Ly9lbi5tLndpa2lwZWRpYS5vcmcvd2lraS9HaXJs&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 42
-    },
-    {
-      "id": "auto_8jf0oi",
-      "name": "AI Mode",
-      "link": "https://www.bing.com/copilotsearch?q=Buddy4Study+Vidyasaarathi+Foundation+For+Excellence+scholarships+India+scholarship+official+trusted+India&FORM=CSSCOP",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 34
-    },
-    {
-      "id": "auto_18u2g7k",
-      "name": "Web",
-      "link": "https://www.bing.com/ck/a?!&&p=7833af60b43088fabb27b69ad26531c22ccfcf26764e74337f4efbb771cf1c4bJmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=30078456-7bbc-67a6-3e01-9c7f7a8c667a&u=a1L3NlYXJjaD9xPUJ1ZGR5NFN0dWR5K1ZpZHlhc2FhcmF0aGkrRm91bmRhdGlvbitGb3IrRXhjZWxsZW5jZStzY2hvbGFyc2hpcHMrSW5kaWErc2Nob2xhcnNoaXArb2ZmaWNpYWwrdHJ1c3RlZCtJbmRpYSZ3ZWJzY3A9MSZGT1JNPUhEUldTQw&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 34
-    },
-    {
-      "id": "auto_1uc0we",
-      "name": "Some results have been removed",
-      "link": "https://www.bing.com/ck/a?!&&p=3f013d99f5bf7dd13187f2202a09784e7da27aad4f4dc27768c1954fafae859aJmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=30078456-7bbc-67a6-3e01-9c7f7a8c667a&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9NjE3MzUw&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 34
-    },
-    {
-      "id": "auto_dk6lb5",
-      "name": "Privacy",
-      "link": "https://www.bing.com/ck/a?!&&p=2bb5a66509f10ac6e94b22757a4b07f7135359a2529d9033f1c4b6e96569cb95JmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=30078456-7bbc-67a6-3e01-9c7f7a8c667a&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 34
-    },
-    {
-      "id": "auto_1uylfjb",
-      "name": "Learn more",
-      "link": "https://www.bing.com/ck/a?!&&p=cee0b5fa3a0338688871f2786ec731bee882905e61aafc2b36e5060997d55df6JmltdHM9MTc5NjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=30078456-7bbc-67a6-3e01-9c7f7a8c667a&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZDE4ZmM4MTUtYWMzNy00NzIzLWJjNjctOTIyOWNlM2ViNmEzPw&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 34
-    },
-    {
-      "id": "auto_7e8cai",
-      "name": "7a6-3e01-9c7f7a8c667a&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZD",
-      "link": "https://www.bing.com/copilotsearch?q=Buddy4Study%20Vidyasaarathi%20Foundation%20For%20Excellence%20scholarships%20India%20scholarship%20official%20trusted%20India&form=CSBSBX",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 34
     }
   ],
   "skippedRecords": [],
