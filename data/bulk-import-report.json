@@ -1,55 +1,37 @@
 {
-  "generatedAt": "2026-12-11T18:42:45.411Z",
+  "generatedAt": "2026-12-12T17:23:06.965Z",
   "mode": "import",
   "importMode": "auto_active",
   "sourcePack": "all",
   "sourcePackLabel": "All Packs",
   "collection": "scholarships",
-  "added": 4,
-  "updated": 39,
+  "added": 2,
+  "updated": 30,
   "skipped": 0,
   "failed": 0,
   "activeCandidates": 0,
-  "draftCandidates": 43,
+  "draftCandidates": 32,
   "autoPublishThreshold": 85,
   "secretStatus": {
     "firebaseServiceAccount": "present",
     "firebaseProjectId": "using-service-account-project"
   },
-  "explainer": "Import finished. Added 4, refreshed 39, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 43.",
-  "feedGeneratedAt": "2026-12-11T18:42:04.383Z",
+  "explainer": "Import finished. Added 2, refreshed 30, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 32.",
+  "feedGeneratedAt": "2026-12-12T17:22:45.899Z",
   "imported": [
     {
-      "id": "auto_187pawd",
-      "name": "Image 9: Push Pin Icon",
-      "link": "https://r.bing.com/rp/NbA_o5_JH0GEi8eQ-UOtARHo4pE.svg",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 52,
-      "sourceTrust": "review"
-    },
-    {
-      "id": "auto_aavhxx",
-      "name": "Image 10: Filled Push Pin Icon",
-      "link": "https://r.bing.com/rp/Dl3Mgy5b8mZk0rO25YbvLM3bp7Q.svg",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 52,
-      "sourceTrust": "review"
-    },
-    {
-      "id": "auto_18k1gv9",
-      "name": "Robinson Armament XCR-L and XCR-M. Still the most hated guns on …",
-      "link": "https://www.bing.com/ck/a?!&&p=c406b2ef26a20fb3a0aaf80fcd863ceb51299aaf17b7e9e3b205dc7547b6d3b5JmltdHM9MTc5Njk0NzIwMA&ptn=3&ver=2&hsh=4&fclid=008effad-9aff-6e5d-0373-e7819b486fc6&u=a1aHR0cHM6Ly93d3cuYXIxNS5jb20vZm9ydW1zL0FybW9yeS9Sb2JpbnNvbi1Bcm1hbWVudC1YQ1ItTC1hbmQtWENSLU0tU3RpbGwtdGhlLW1vc3QtaGF0ZWQtZ3Vucy1vbi10aGUtd2Viei0vMi01MTI1NTAv&ntb=1",
+      "id": "auto_1khnnkv",
+      "name": "PYRAMID POINTS",
+      "link": "https://www.bing.com/ck/a?!&&p=25075a82fd0a91c7db4c3b8c8e23be8a128e1ee53ad789f09cfc9a2ac153b65cJmltdHM9MTc5NzAzMzYwMA&ptn=3&ver=2&hsh=4&fclid=16aba3b1-7550-674e-1946-bb9c7410665c&u=a1aHR0cHM6Ly93d3cuZG94YWFjYWRlbXkuY29tL3dwLWNvbnRlbnQvdGhlbWVzL2RveGFhY2FkZW15YW4vcHB0L3BuL0NoYXB0ZXJfMDQxLnBwdA&ntb=1",
       "status": "draft",
       "sourcePack": "all",
       "aiConfidence": 42,
       "sourceTrust": "review"
     },
     {
-      "id": "auto_rj054j",
-      "name": "Snehaja . - Vellarikkund, Kerala, India | Professional ...",
-      "link": "https://www.bing.com/ck/a?!&&p=2c884762c6f8213b7c24a902a49fbaf85c92112f06f1f44b897d550a911d3eabJmltdHM9MTc5Njk0NzIwMA&ptn=3&ver=2&hsh=4&fclid=1bb4fa79-cbfb-6742-0d4f-e255cabb660a&u=a1aHR0cHM6Ly9pbi5saW5rZWRpbi5jb20vaW4vc25laGFqYTc&ntb=1",
+      "id": "auto_1q7ewyl",
+      "name": "Insert page numbers on worksheets | **Microsoft** Support",
+      "link": "https://www.bing.com/ck/a?!&&p=c22f18356358b6c7cc669d5fc58be611ad2b484a50c3602a35e895bac3f5e5b6JmltdHM9MTc5NzAzMzYwMA&ptn=3&ver=2&hsh=4&fclid=04d70f07-1b5d-6f4c-25bd-172a1a836e98&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vZW4tdXMvZXhjZWwvaW5zZXJ0LXBhZ2UtbnVtYmVycy1vbi13b3Jrc2hlZXRz&ntb=1",
       "status": "draft",
       "sourcePack": "all",
       "aiConfidence": 34,
@@ -194,92 +176,44 @@
       "aiConfidence": 56
     },
     {
-      "id": "auto_14fgt6u",
-      "name": "Home | Federal **Student** Aid",
-      "link": "https://www.bing.com/ck/a?!&&p=b18d948dc5eeb1a32135aa36ed86820cfb6514882c562aec6ee7e40f29eef237JmltdHM9MTc5Njk0NzIwMA&ptn=3&ver=2&hsh=4&fclid=13a53210-e6a9-6220-0b7b-2a3ce79c635c&u=a1aHR0cHM6Ly9zdHVkZW50YWlkLmdvdi8&ntb=1",
+      "id": "auto_1r08dzp",
+      "name": "**Engineering** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=f72590f4309cc8bf7439ebee085e103dd921bab77579bcf06f1cc4c52bcb8aebJmltdHM9MTc5NzAzMzYwMA&ptn=3&ver=2&hsh=4&fclid=3a134b93-a371-6981-34a5-53bea25c68e0&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvRW5naW5lZXJpbmc&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_4lp1jw",
+      "name": "**Minority** | Definition & Facts | Britannica",
+      "link": "https://www.bing.com/ck/a?!&&p=54b915d0f1861361005e3c21698640a0acd9daf19d09e5dacd564a3826f5cdadJmltdHM9MTc5NzAzMzYwMA&ptn=3&ver=2&hsh=4&fclid=263036ea-a24d-612d-228d-2ec7a3ac60f1&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vdG9waWMvbWlub3JpdHk&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 52
     },
     {
       "id": "auto_c9zox",
-      "name": "://www.bing.com/search?q=minority%20scholarship%20students%20India%20scheme%20apply%20scholarship%20official%20trusted%2",
+      "name": "s://www.bing.com/search?q=student%20scholarship%20India%20guidelines%20notification%20scholarship%20official%20trusted%2",
       "link": "https://www.bing.com/?FORM=Z9FD1",
       "status": "draft",
       "reason": "same_url_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_187h6st",
-      "name": "Image 11: Close",
-      "link": "https://r.bing.com/rp/fdVZU4ttbw8NDRm6H3I5BW3_vCo.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_1iq8b3c",
-      "name": "Image 12: Close",
-      "link": "https://r.bing.com/rp/4L4QdyjTv0HYE2Ig2ol9eYoqxg8.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_1x5mknk",
-      "name": "Image 13",
-      "link": "https://r.bing.com/rp/Fsa_OI0AplCnVoXGca8ALOo0S0s.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_1j21ybu",
-      "name": "Image 14: Drop an image here",
-      "link": "https://r.bing.com/rp/UusW4P7f5q9mXctgEuZhyIziufA.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_1b5oeld",
-      "name": "Image 15: Drop an image here",
-      "link": "https://r.bing.com/rp/4A9D07RlW6M7gPmPQQydX3khDJc.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_1lwf3wj",
-      "name": "Image 16",
-      "link": "https://r.bing.com/rp/OHA5u4HW70mLbGkOE41WRDXcYTY.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_1c8fj3k",
-      "name": "Image 17: paste image link to search",
-      "link": "https://r.bing.com/rp/UzLAW1Q1WOatPD4L3XbeKD9b0Lg.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_oncxxh",
-      "name": "%20India%20scheme%20apply%20scholarship%20official%20trusted%20India&toHttps=1&redig=542758640B6B4477899B6F579E064B55) T",
-      "link": "https://www.bing.com/images",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 52
+      "aiConfidence": 42
     },
     {
       "id": "auto_1xfm6n7",
-      "name": "B6B4477899B6F579E064B55) To use Visual Search, enable the camera in this browser [](https://www.bing.com/images) [Reward",
+      "name": "a%20guidelines%20notification%20scholarship%20official%20trusted%20India&toHttps=1&redig=43F2DB46220A4E0794E841F9961F13C",
       "link": "http://localhost/c204bf19f78776c25e5ce1a602bee57e",
       "status": "draft",
       "reason": "same_url_already_exists",
-      "aiConfidence": 52
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_8jf0oi",
+      "name": "AI Mode",
+      "link": "https://www.bing.com/copilotsearch?q=student+scholarship+India+guidelines+notification+scholarship+official+trusted+India&FORM=CSSCOP",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
     },
     {
       "id": "auto_1kbff5d",
@@ -287,76 +221,52 @@
       "link": "https://www.bing.com/?scope=web&FORM=HDRSC1",
       "status": "draft",
       "reason": "same_name_already_exists",
-      "aiConfidence": 52
+      "aiConfidence": 42
     },
     {
-      "id": "auto_8jf0oi",
-      "name": "AI Mode",
-      "link": "https://www.bing.com/copilotsearch?q=minority+scholarship+students+India+scheme+apply+scholarship+official+trusted+India&FORM=CSSCOP",
+      "id": "auto_d1x811",
+      "name": "Web Mode",
+      "link": "https://www.bing.com/ck/a?!&&p=d7d7141f9f8a37d12a7f58226a8b6ec9c1b8c4656b8c5dca33424a2bbccdc464JmltdHM9MTc5NzAzMzYwMA&ptn=3&ver=2&hsh=4&fclid=16aba3b1-7550-674e-1946-bb9c7410665c&u=a1L3NlYXJjaD9xPXN0dWRlbnQrc2Nob2xhcnNoaXArSW5kaWErZ3VpZGVsaW5lcytub3RpZmljYXRpb24rc2Nob2xhcnNoaXArb2ZmaWNpYWwrdHJ1c3RlZCtJbmRpYSZ3ZWJzY3A9MSZGT1JNPUhEUldTQw&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_wzjenc",
-      "name": "Images",
-      "link": "https://www.bing.com/ck/a?!&&p=78731b29e44abefee17cfbd7535a5e7424a916b82db0a1b143b5f7810658ef83JmltdHM9MTc5Njk0NzIwMA&ptn=3&ver=2&hsh=4&fclid=1abcd0b4-473c-6fc1-3303-c89846746e42&u=a1L2ltYWdlcy9zZWFyY2g_cT1taW5vcml0eStzY2hvbGFyc2hpcCtzdHVkZW50cytJbmRpYStzY2hlbWUrYXBwbHkrc2Nob2xhcnNoaXArb2ZmaWNpYWwrdHJ1c3RlZCtJbmRpYSZGT1JNPUhEUlNDMg&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_ai3n9y",
-      "name": "Read more",
-      "link": "https://www.bing.com/ck/a?!&&p=733f4e15449d8a3af2ae3ae3972c91cad8b866c2e0193e3d0f4d05b3aa1b5623JmltdHM9MTc5Njk0NzIwMA&ptn=3&ver=2&hsh=4&fclid=1abcd0b4-473c-6fc1-3303-c89846746e42&u=a1aHR0cHM6Ly9kaWN0aW9uYXJ5LmFwYS5vcmcvbWlub3JpdHktZ3JvdXA&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_1uc0we",
-      "name": "Some results have been removed",
-      "link": "https://www.bing.com/ck/a?!&&p=3e33f3f6e78fe696a165963eca5cef5d5e72bf268692f1e4ba090e05ade8a887JmltdHM9MTc5Njk0NzIwMA&ptn=3&ver=2&hsh=4&fclid=1abcd0b4-473c-6fc1-3303-c89846746e42&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9NjE3MzUw&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 52
+      "aiConfidence": 42
     },
     {
       "id": "auto_dk6lb5",
       "name": "Privacy",
-      "link": "https://www.bing.com/ck/a?!&&p=aeb9e093dc185efc5079a815aced342ba1b95db0539acc951b7b06fbbe383513JmltdHM9MTc5Njk0NzIwMA&ptn=3&ver=2&hsh=4&fclid=1abcd0b4-473c-6fc1-3303-c89846746e42&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+      "link": "https://www.bing.com/ck/a?!&&p=4f3c7c07e62935f535be099d77aadd7aefa3abc7bba6ecced83417d52ce3883eJmltdHM9MTc5NzAzMzYwMA&ptn=3&ver=2&hsh=4&fclid=16aba3b1-7550-674e-1946-bb9c7410665c&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
-      "aiConfidence": 52
+      "aiConfidence": 42
     },
     {
-      "id": "auto_1uylfjb",
-      "name": "Learn more",
-      "link": "https://www.bing.com/ck/a?!&&p=3c70fa33287e6643028d8148a14447bc25add5d77de086245616400d78cc29abJmltdHM9MTc5Njk0NzIwMA&ptn=3&ver=2&hsh=4&fclid=1abcd0b4-473c-6fc1-3303-c89846746e42&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZDE4ZmM4MTUtYWMzNy00NzIzLWJjNjctOTIyOWNlM2ViNmEzPw&ntb=1",
+      "id": "auto_la5j1z",
+      "name": "Terms",
+      "link": "https://www.bing.com/ck/a?!&&p=993472b6790bc23b54553edeb140d410e0354ab4473f81b123b38b0d5c65f343JmltdHM9MTc5NzAzMzYwMA&ptn=3&ver=2&hsh=4&fclid=16aba3b1-7550-674e-1946-bb9c7410665c&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
-      "aiConfidence": 52
+      "aiConfidence": 42
     },
     {
-      "id": "auto_ofs0q1",
-      "name": "fc1-3303-c89846746e42&u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vdG9waWMvaG93LWJpbmctZGVsaXZlcnMtc2VhcmNoLXJlc3VsdHMtZD",
-      "link": "https://www.bing.com/copilotsearch?q=minority%20scholarship%20students%20India%20scheme%20apply%20scholarship%20official%20trusted%20India&form=CSBSBX",
+      "id": "auto_1g2sy2r",
+      "name": "**Microsoft** - Official Home Page",
+      "link": "https://www.bing.com/ck/a?!&&p=505bbbc914c593c5a738056c63b8d10e55c411c6beeebb8fc892d545482e9412JmltdHM9MTc5NzAzMzYwMA&ptn=3&ver=2&hsh=4&fclid=371c3018-1af5-6ea3-206f-28351bbd6f77&u=a1aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9lbi11cy8_bXNvY2tpZD0zNzFjMzAxODFhZjU2ZWEzMjA2ZjI4MzUxYmJkNmY3Nw&ntb=1",
       "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_1svhpz8",
-      "name": "![Image 29",
-      "link": "https://r.bing.com/rp/UnymAcWJ5Kv1VqIL-fXCbb1ZcLM.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 52
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
     },
     {
       "id": "auto_pxn9gp",
       "name": "**Telangana** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=13f9ea32c0cd3280bf857b70d99e383cf55717859bf04a8515860d8386c752adJmltdHM9MTc5Njk0NzIwMA&ptn=3&ver=2&hsh=4&fclid=116305f3-6cb5-68fb-2d05-1ddf6ddb69bd&u=a1aHR0cHM6Ly9lbi5tLndpa2lwZWRpYS5vcmcvd2lraS9UZWxhbmdhbmE&ntb=1",
+      "link": "https://www.bing.com/ck/a?!&&p=1901094b00b1000e57943a67fd41d24abc208b7ad48b25b6f678984017a595b3JmltdHM9MTc5NzAzMzYwMA&ptn=3&ver=2&hsh=4&fclid=36ab0ab0-b412-61c4-267f-129db5f76052&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvVGVsYW5nYW5h&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1lwoa31",
+      "name": "**South Carolina** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=e5081d734f39be792b04c2d97817339863136e51b46cb9f45400c9150d534e2eJmltdHM9MTc5NzAzMzYwMA&ptn=3&ver=2&hsh=4&fclid=2cccc9a3-9768-6687-18e4-d18e965067ac&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvU291dGhfQ2Fyb2xpbmE&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 42
@@ -364,7 +274,7 @@
     {
       "id": "auto_1a9dgai",
       "name": "**Girl** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=8db97114b77f296d20a068e107f1e1e867195bcaeb04e431f21353f3c92ff442JmltdHM9MTc5Njk0NzIwMA&ptn=3&ver=2&hsh=4&fclid=09977774-4830-6baf-1b19-6f58497c6ae0&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvR2lybA&ntb=1",
+      "link": "https://www.bing.com/ck/a?!&&p=6b22be20dc9d7bdfb28c58eb4240930b8bcdadca001aefa366fbcb776efb5617JmltdHM9MTc5NzAzMzYwMA&ptn=3&ver=2&hsh=4&fclid=2682a3e5-4a96-615b-32f4-bbc84ba46094&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvR2lybA&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 42
