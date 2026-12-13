@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T18:44:10.249Z",
-  "date": "2026-12-12",
+  "generatedAt": "2026-12-13T18:12:04.530Z",
+  "date": "2026-12-13",
   "mode": "auto-check-and-write",
   "firestore": {
     "enabled": true,
@@ -15,31 +15,31 @@
       "source": "National Scholarship Portal",
       "found": 18,
       "errors": 0,
-      "ms": 5928
+      "ms": 6230
     },
     {
       "source": "AICTE Official Site",
       "found": 1,
       "errors": 1,
-      "ms": 513
+      "ms": 611
     },
     {
       "source": "AP Jnanabhumi",
       "found": 1,
       "errors": 1,
-      "ms": 10022
+      "ms": 2970
     },
     {
       "source": "Telangana ePASS",
       "found": 1,
       "errors": 1,
-      "ms": 339
+      "ms": 296
     },
     {
       "source": "UGC Official Site",
       "found": 5,
       "errors": 0,
-      "ms": 6410
+      "ms": 7033
     }
   ],
   "totals": {
