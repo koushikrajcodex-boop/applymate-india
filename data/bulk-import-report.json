@@ -1,61 +1,24 @@
 {
-  "generatedAt": "2026-12-14T18:00:22.051Z",
+  "generatedAt": "2026-12-15T22:11:01.231Z",
   "mode": "import",
   "importMode": "auto_active",
   "sourcePack": "all",
   "sourcePackLabel": "All Packs",
   "collection": "scholarships",
-  "added": 4,
-  "updated": 22,
+  "added": 0,
+  "updated": 17,
   "skipped": 0,
   "failed": 0,
   "activeCandidates": 0,
-  "draftCandidates": 26,
+  "draftCandidates": 17,
   "autoPublishThreshold": 85,
   "secretStatus": {
     "firebaseServiceAccount": "present",
     "firebaseProjectId": "using-service-account-project"
   },
-  "explainer": "Import finished. Added 4, refreshed 22, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 26.",
-  "feedGeneratedAt": "2026-12-14T18:00:00.084Z",
-  "imported": [
-    {
-      "id": "auto_2eyn8a",
-      "name": "Loop Returns | The Operations Platform Built for Retention",
-      "link": "https://www.bing.com/ck/a?!&&p=a4b7755f4b7002dfc021f94314f3b7e2f27176a0929e41b9ab06ef663d5143fdJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=341954a4-eb45-688c-22a8-4c8beaba69f4&u=a1aHR0cHM6Ly93d3cubG9vcHJldHVybnMuY29tLw&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 42,
-      "sourceTrust": "review"
-    },
-    {
-      "id": "auto_15m5gto",
-      "name": "Men's Basketball - Queens University of Charlotte Athletics",
-      "link": "https://www.bing.com/ck/a?!&&p=5ab0af100ae3c70752926b6a30d78ab2a3603e3336a9bbc8f50c181f1f7656f8JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=1526f367-e5d7-6bc1-230d-eb48e4016a3c&u=a1aHR0cHM6Ly9xdWVlbnNhdGhsZXRpY3MuY29tL3Nwb3J0cy9tZW5zLWJhc2tldGJhbGw&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 34,
-      "sourceTrust": "review"
-    },
-    {
-      "id": "auto_7jdfzw",
-      "name": "Men's Swimming & Diving - Queens University of Charlotte Athletics",
-      "link": "https://www.bing.com/ck/a?!&&p=251115c88af35bf4aef5360aaef084e0ea07577431cd9b81f78dee36e67e27ecJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=1526f367-e5d7-6bc1-230d-eb48e4016a3c&u=a1aHR0cHM6Ly9xdWVlbnNhdGhsZXRpY3MuY29tL3Nwb3J0cy9tZW5zLXN3aW1taW5nLWFuZC1kaXZpbmc&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 34,
-      "sourceTrust": "review"
-    },
-    {
-      "id": "auto_1p7l6r3",
-      "name": "Grant Leonard - Head Men's Basketball Coach - Men's Basketball …",
-      "link": "https://www.bing.com/ck/a?!&&p=200d84c52445367616e1652f75da8093f74e646b20f96c3ab4926b7749247478JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=1526f367-e5d7-6bc1-230d-eb48e4016a3c&u=a1aHR0cHM6Ly9xdWVlbnNhdGhsZXRpY3MuY29tL3Nwb3J0cy9tZW5zLWJhc2tldGJhbGwvcm9zdGVyL2NvYWNoZXMvZ3JhbnQtbGVvbmFyZC8yMTM2&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 34,
-      "sourceTrust": "review"
-    }
-  ],
+  "explainer": "Import finished. Added 0, refreshed 17, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 17.",
+  "feedGeneratedAt": "2026-12-15T22:10:46.918Z",
+  "imported": [],
   "updatedRecords": [
     {
       "id": "FP3ZGiBR81mtoXNttDEy",
@@ -192,46 +155,6 @@
       "status": "draft",
       "reason": "same_url_already_exists",
       "aiConfidence": 56
-    },
-    {
-      "id": "auto_4lp1jw",
-      "name": "**Minority** | Definition & Facts | Britannica",
-      "link": "https://www.bing.com/ck/a?!&&p=f6e22b15c7b3e95ea2dee107aa3fd29097b3ecd24b9967ce0ed6d64d30bcda61JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=243474f2-10b1-681d-30b2-6cdd116769a0&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vdG9waWMvbWlub3JpdHk&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 52
-    },
-    {
-      "id": "auto_12dxzsv",
-      "name": "**Andhra Pradesh** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=161b26740a6c1093729f4191b02e0b75b8860cb23e31b36938028b011310d1c9JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=3194aa37-a161-620a-1701-b218a0de63dd&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQW5kaHJhX1ByYWRlc2g&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_pxn9gp",
-      "name": "**Telangana** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=488c5386add830512a28d1a8462a85128415ffc295689bdc7227f422bb3f3918JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=1e40fb42-0230-61f8-01fe-e36d03e960dd&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvVGVsYW5nYW5h&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_1lwoa31",
-      "name": "**South Carolina** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=a1e286aec64ddbcee5a961db661335249dcbf79f7214208ce5790cc8fe2e08b0JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=330e6d1d-d556-6b21-097a-7532d4da6a24&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvU291dGhfQ2Fyb2xpbmE&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_1a9dgai",
-      "name": "**Girl** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=ce7705b6036cfb70c65c7b841e02587a378a706d40d62668387f99ba8671df70JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=1b0fac8b-63dd-6bca-2b81-b4a462176a6d&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvR2lybA&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
     }
   ],
   "skippedRecords": [],
