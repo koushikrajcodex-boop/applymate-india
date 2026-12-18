@@ -1,43 +1,24 @@
 {
-  "generatedAt": "2026-12-17T08:54:51.297Z",
+  "generatedAt": "2026-12-18T08:51:01.994Z",
   "mode": "import",
   "importMode": "auto_active",
   "sourcePack": "all",
   "sourcePackLabel": "All Packs",
   "collection": "scholarships",
-  "added": 2,
-  "updated": 35,
+  "added": 0,
+  "updated": 17,
   "skipped": 0,
   "failed": 0,
   "activeCandidates": 0,
-  "draftCandidates": 37,
+  "draftCandidates": 17,
   "autoPublishThreshold": 85,
   "secretStatus": {
     "firebaseServiceAccount": "present",
     "firebaseProjectId": "using-service-account-project"
   },
-  "explainer": "Import finished. Added 2, refreshed 35, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 37.",
-  "feedGeneratedAt": "2026-12-17T08:54:29.431Z",
-  "imported": [
-    {
-      "id": "auto_wpd58m",
-      "name": "**Engine Overhaul** – **AirWorx**",
-      "link": "https://www.bing.com/ck/a?!&&p=bc7c2360e6d0b1910fc838634b9ee1a1eeb9b807b4381cdaddbd731345818b64JmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=128a40ee-bd14-6cf0-0d0b-58dcbcb76d76&u=a1aHR0cHM6Ly9haXJ3b3J4YXZpYXRpb24uY29tL2VuZ2luZS1vdmVyaGF1bC8&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 52,
-      "sourceTrust": "review"
-    },
-    {
-      "id": "auto_inbvno",
-      "name": "**Walmart** Supercenter in **Redmond**, **OR** | Grocery, Electronics, Toys ...",
-      "link": "https://www.bing.com/ck/a?!&&p=b563f852e98ba09f6bd1026259fe24b6620a5e901e7c283c5449cd56be0f3ddeJmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=1772b9ea-c28c-6c17-1256-a1d8c3a06d89&u=a1aHR0cHM6Ly93d3cud2FsbWFydC5jb20vc3RvcmUvMjI0My1yZWRtb25kLW9y&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 34,
-      "sourceTrust": "review"
-    }
-  ],
+  "explainer": "Import finished. Added 0, refreshed 17, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 17.",
+  "feedGeneratedAt": "2026-12-18T08:50:52.692Z",
+  "imported": [],
   "updatedRecords": [
     {
       "id": "FP3ZGiBR81mtoXNttDEy",
@@ -174,150 +155,6 @@
       "status": "draft",
       "reason": "same_url_already_exists",
       "aiConfidence": 56
-    },
-    {
-      "id": "auto_c9zox",
-      "name": "s://www.bing.com/search?q=student%20scholarship%20India%20guidelines%20notification%20scholarship%20official%20trusted%2",
-      "link": "https://www.bing.com/?FORM=Z9FD1",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_1xfm6n7",
-      "name": "a%20guidelines%20notification%20scholarship%20official%20trusted%20India&toHttps=1&redig=C41D4D21523248C084BD285C14A6073",
-      "link": "http://localhost/c204bf19f78776c25e5ce1a602bee57e",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_8jf0oi",
-      "name": "AI Mode",
-      "link": "https://www.bing.com/copilotsearch?q=student+scholarship+India+guidelines+notification+scholarship+official+trusted+India&FORM=CSSCOP",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_1kbff5d",
-      "name": "All",
-      "link": "https://www.bing.com/?scope=web&FORM=HDRSC1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_d1x811",
-      "name": "Web Mode",
-      "link": "https://www.bing.com/ck/a?!&&p=e1441800e807ca66e63cfd7a7edd7e1a01b77a1738a54d923d5fd290936d9cd9JmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=30d68d16-19ff-6d48-2c99-952418176c5d&u=a1L3NlYXJjaD9xPXN0dWRlbnQrc2Nob2xhcnNoaXArSW5kaWErZ3VpZGVsaW5lcytub3RpZmljYXRpb24rc2Nob2xhcnNoaXArb2ZmaWNpYWwrdHJ1c3RlZCtJbmRpYSZ3ZWJzY3A9MSZGT1JNPUhEUldTQw&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_ai3n9y",
-      "name": "Read more",
-      "link": "https://www.bing.com/ck/a?!&&p=cfc363f02261798f70b8bf268da036ebfacce5b072ed714b63f1092a56365062JmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=30d68d16-19ff-6d48-2c99-952418176c5d&u=a1aHR0cHM6Ly9xLm11c2QubmV0L3N0dWRlbnRwb3J0YWw&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_1uc0we",
-      "name": "Some results have been removed",
-      "link": "https://www.bing.com/ck/a?!&&p=fbf144561bf6155c2d1003bcfd178333a7edfa8cbc1a12baa6dd1dbf3cc5b099JmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=30d68d16-19ff-6d48-2c99-952418176c5d&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9NjE3MzUw&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_dk6lb5",
-      "name": "Privacy",
-      "link": "https://www.bing.com/ck/a?!&&p=183779c2d255dcd57f00ce17570b69d224bd866fcef74afd7462ac86168b13a3JmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=30d68d16-19ff-6d48-2c99-952418176c5d&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_la5j1z",
-      "name": "Terms",
-      "link": "https://www.bing.com/ck/a?!&&p=a7a2ee498fd647e8ef97823b53c07fc3dd2d798d63741ecb703a5bdca3750413JmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=30d68d16-19ff-6d48-2c99-952418176c5d&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_kt5mki",
-      "name": "Search",
-      "link": "https://www.bing.com/copilotsearch?q=engineering+student+scholarship+India+AICTE+corporate+foundation+scholarship+official+trusted+India&FORM=CSSCOP",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_18u2g7k",
-      "name": "Web",
-      "link": "https://www.bing.com/ck/a?!&&p=217a487ed6cbbfa6cbb849afaf402f71587a211b6e98dc06974f58740e42bce2JmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=0439dca7-06b3-68f0-1e6f-c495070d69bb&u=a1L3NlYXJjaD9xPWVuZ2luZWVyaW5nK3N0dWRlbnQrc2Nob2xhcnNoaXArSW5kaWErQUlDVEUrY29ycG9yYXRlK2ZvdW5kYXRpb24rc2Nob2xhcnNoaXArb2ZmaWNpYWwrdHJ1c3RlZCtJbmRpYSZ3ZWJzY3A9MSZGT1JNPUhEUldTQw&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_ai3n9y",
-      "name": "Read more",
-      "link": "https://www.bing.com/ck/a?!&&p=a6bb8fe68c6e84e8279774a9557296db32498f30ca8ec49ca3bbe79e56da01ceJmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=0439dca7-06b3-68f0-1e6f-c495070d69bb&u=a1aHR0cHM6Ly9zaW1wbGUubS53aWtpcGVkaWEub3JnL3dpa2kvRW5naW5lZXJpbmc&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_dk6lb5",
-      "name": "Privacy",
-      "link": "https://www.bing.com/ck/a?!&&p=3e90d312bf7b93eb7e204cf504a856c50ee749bb3febb55e3b0124ac866272dfJmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=0439dca7-06b3-68f0-1e6f-c495070d69bb&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_la5j1z",
-      "name": "Terms",
-      "link": "https://www.bing.com/ck/a?!&&p=18cac778ec30e851173adb322d533eb8b7398d2540833c5d833e25283497849dJmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=0439dca7-06b3-68f0-1e6f-c495070d69bb&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_12dxzsv",
-      "name": "**Andhra Pradesh** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=c010c21fbdc97e607a17797b8512e694f9f99cb143a707ef76491ee7847a3f22JmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=2d27434b-a1a1-6bdb-26ba-5b79a0746ae8&u=a1aHR0cHM6Ly9lbi5tLndpa2lwZWRpYS5vcmcvd2lraS9BbmRocmFfUHJhZGVzaA&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_pxn9gp",
-      "name": "**Telangana** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=55848b17f269cd82e24cc62893c7f62d635114f90b497a3d0274401bc871052aJmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=1b0482d3-b8dc-6903-25f5-9ae1b91068b8&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvVGVsYW5nYW5h&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_1lwoa31",
-      "name": "**South Carolina** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=a51c26f2e58021fe7fc3d1fcee197ef98331a5fdfe234016fb3a94e7ad911b34JmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=3da55732-174a-6d01-3ac5-4f0016bd6ce5&u=a1aHR0cHM6Ly9lbi5tLndpa2lwZWRpYS5vcmcvd2lraS9Tb3V0aF9DYXJvbGluYQ&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_1a9dgai",
-      "name": "**Girl** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=b3df780adce4f29c9a5e6772a2e4a97ebeec9275264ab55308ab37d02387b7a2JmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=01c2e6df-7c58-66e2-0070-feed7d42675f&u=a1aHR0cHM6Ly9lbi5tLndpa2lwZWRpYS5vcmcvd2lraS9HaXJs&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
     }
   ],
   "skippedRecords": [],
