@@ -1,24 +1,43 @@
 {
-  "generatedAt": "2026-12-19T08:38:44.250Z",
+  "generatedAt": "2026-12-20T08:46:01.039Z",
   "mode": "import",
   "importMode": "auto_active",
   "sourcePack": "all",
   "sourcePackLabel": "All Packs",
   "collection": "scholarships",
-  "added": 0,
-  "updated": 17,
+  "added": 2,
+  "updated": 30,
   "skipped": 0,
   "failed": 0,
   "activeCandidates": 0,
-  "draftCandidates": 17,
+  "draftCandidates": 32,
   "autoPublishThreshold": 85,
   "secretStatus": {
     "firebaseServiceAccount": "present",
     "firebaseProjectId": "using-service-account-project"
   },
-  "explainer": "Import finished. Added 0, refreshed 17, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 17.",
-  "feedGeneratedAt": "2026-12-19T08:38:29.170Z",
-  "imported": [],
+  "explainer": "Import finished. Added 2, refreshed 30, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 32.",
+  "feedGeneratedAt": "2026-12-20T08:45:38.543Z",
+  "imported": [
+    {
+      "id": "auto_1d2vm9r",
+      "name": "Instagram",
+      "link": "https://www.bing.com/ck/a?!&&p=64d9f07c7e8dadcb54275dd3cdcb53cc78b28f1d20c38990fb8fcca832baa231JmltdHM9MTc5NzcyNDgwMA&ptn=3&ver=2&hsh=4&fclid=1e5c3934-e976-67c6-37ba-2101e8856602&u=a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9leHBsb3JlL2xvY2F0aW9ucy80MTQyMDYzMTU4MDcxNTgv&ntb=1",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 42,
+      "sourceTrust": "review"
+    },
+    {
+      "id": "auto_19tpl3j",
+      "name": "The Night Agent Season 3 Cast: New Faces, Returning Favorites",
+      "link": "https://www.bing.com/ck/a?!&&p=a0481a8dbe982c19407e96e434099dfe0951b56dbb0b458c9e5551efed1f590aJmltdHM9MTc5NzcyNDgwMA&ptn=3&ver=2&hsh=4&fclid=082bb4f7-bf42-69f4-3a83-acc2bee868fb&u=a1aHR0cHM6Ly93d3cubmV0ZmxpeC5jb20vdHVkdW0vYXJ0aWNsZXMvbmlnaHQtYWdlbnQtc2Vhc29uLTMtY2hhcmFjdGVyLWNhc3QtZ3VpZGU&ntb=1",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 34,
+      "sourceTrust": "review"
+    }
+  ],
   "updatedRecords": [
     {
       "id": "FP3ZGiBR81mtoXNttDEy",
@@ -155,6 +174,110 @@
       "status": "draft",
       "reason": "same_url_already_exists",
       "aiConfidence": 56
+    },
+    {
+      "id": "auto_14fgt6u",
+      "name": "Home | Federal **Student** Aid",
+      "link": "https://www.bing.com/ck/a?!&&p=aa2cc37df86095208d7b14bb76062468f297f1caef0f57df42b5deb0217ebf71JmltdHM9MTc5NzcyNDgwMA&ptn=3&ver=2&hsh=4&fclid=2d8155ea-2f99-6d53-1e2e-4ddf2e946ce0&u=a1aHR0cHM6Ly9zdHVkZW50YWlkLmdvdi8&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_1r08dzp",
+      "name": "**Engineering** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=5b842a02111602c3d0ef3b312c5a7531a501ea37cb7fb7ecf00eefbff049b259JmltdHM9MTc5NzcyNDgwMA&ptn=3&ver=2&hsh=4&fclid=0d55935e-48bd-6410-2df1-8b6b49d6655a&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvRW5naW5lZXJpbmc&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_j5kpbq",
+      "name": "**MINORITY** Definition & Meaning - **Merriam-Webster**",
+      "link": "https://www.bing.com/ck/a?!&&p=55bfcac27ba11fa7d3591e4b9f94359df2d91a581f5122a7f31cf775656d8c8eJmltdHM9MTc5NzcyNDgwMA&ptn=3&ver=2&hsh=4&fclid=26405945-ef83-60cb-1573-4170ee1a6124&u=a1aHR0cHM6Ly93d3cubWVycmlhbS13ZWJzdGVyLmNvbS9kaWN0aW9uYXJ5L21pbm9yaXR5&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_c9zox",
+      "name": "ttps://www.bing.com/search?q=Andhra%20Pradesh%20Jnanabhumi%20scholarship%20students%20scholarship%20official%20trusted%2",
+      "link": "https://www.bing.com/?FORM=Z9FD1",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1xfm6n7",
+      "name": "humi%20scholarship%20students%20scholarship%20official%20trusted%20India&toHttps=1&redig=F3456DF552FD4A3FA156EAE0CE055A8",
+      "link": "http://localhost/c204bf19f78776c25e5ce1a602bee57e",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_8jf0oi",
+      "name": "AI Mode",
+      "link": "https://www.bing.com/copilotsearch?q=Andhra+Pradesh+Jnanabhumi+scholarship+students+scholarship+official+trusted+India&FORM=CSSCOP",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1kbff5d",
+      "name": "All",
+      "link": "https://www.bing.com/?scope=web&FORM=HDRSC1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_18u2g7k",
+      "name": "Web",
+      "link": "https://www.bing.com/ck/a?!&&p=ca2e02414f4f5de767d86b3bfaf024cfa5bc3278c704b19eaf1926e2646159abJmltdHM9MTc5NzcyNDgwMA&ptn=3&ver=2&hsh=4&fclid=2e1ffd73-ae78-69ba-35d3-e546afa668a0&u=a1L3NlYXJjaD9xPUFuZGhyYStQcmFkZXNoK0puYW5hYmh1bWkrc2Nob2xhcnNoaXArc3R1ZGVudHMrc2Nob2xhcnNoaXArb2ZmaWNpYWwrdHJ1c3RlZCtJbmRpYSZ3ZWJzY3A9MSZGT1JNPUhEUldTQw&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_ai3n9y",
+      "name": "Read more",
+      "link": "https://www.bing.com/ck/a?!&&p=838eb59d1116737416747d81d97b33d07a179bfb67f8002c0f6473e01db55920JmltdHM9MTc5NzcyNDgwMA&ptn=3&ver=2&hsh=4&fclid=2e1ffd73-ae78-69ba-35d3-e546afa668a0&u=a1aHR0cHM6Ly93d3cubmV3d29ybGRlbmN5Y2xvcGVkaWEub3JnL2VudHJ5L0FuZGhyYV9QcmFkZXNo&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_dk6lb5",
+      "name": "Privacy",
+      "link": "https://www.bing.com/ck/a?!&&p=1664b15792892ce4798dd60a5051570665328c7194ece7415111a37d722e2f23JmltdHM9MTc5NzcyNDgwMA&ptn=3&ver=2&hsh=4&fclid=2e1ffd73-ae78-69ba-35d3-e546afa668a0&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_la5j1z",
+      "name": "Terms",
+      "link": "https://www.bing.com/ck/a?!&&p=b6356625bd6dde9fc3596f28e0abc1542e18d562c17f412969fdae85d3719112JmltdHM9MTc5NzcyNDgwMA&ptn=3&ver=2&hsh=4&fclid=2e1ffd73-ae78-69ba-35d3-e546afa668a0&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_13xvyn5",
+      "name": "**SC**.GOV - Home | **South Carolina**",
+      "link": "https://www.bing.com/ck/a?!&&p=99be7d215bb9c252a5a53c8aa59e5b89231272979766550a0d30ad930d49b2f4JmltdHM9MTc5NzcyNDgwMA&ptn=3&ver=2&hsh=4&fclid=2c5addc2-ccbf-6e84-2f73-c5f7cd476f91&u=a1aHR0cHM6Ly9zYy5nb3Yv&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1a9dgai",
+      "name": "**Girl** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=5ecce18378945ee6aef9951ea4e87353eb63805f2f755243d61599c71a8ff92bJmltdHM9MTc5NzcyNDgwMA&ptn=3&ver=2&hsh=4&fclid=3982c440-3173-64d9-3558-dc75305c65dd&u=a1aHR0cHM6Ly9lbi5tLndpa2lwZWRpYS5vcmcvd2lraS9HaXJs&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
     }
   ],
   "skippedRecords": [],
