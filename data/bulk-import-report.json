@@ -1,82 +1,28 @@
 {
-  "generatedAt": "2026-12-21T09:43:57.454Z",
+  "generatedAt": "2026-12-22T09:35:46.599Z",
   "mode": "import",
   "importMode": "auto_active",
   "sourcePack": "all",
   "sourcePackLabel": "All Packs",
   "collection": "scholarships",
-  "added": 7,
-  "updated": 35,
+  "added": 1,
+  "updated": 32,
   "skipped": 0,
   "failed": 0,
   "activeCandidates": 0,
-  "draftCandidates": 42,
+  "draftCandidates": 33,
   "autoPublishThreshold": 85,
   "secretStatus": {
     "firebaseServiceAccount": "present",
     "firebaseProjectId": "using-service-account-project"
   },
-  "explainer": "Import finished. Added 7, refreshed 35, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 42.",
-  "feedGeneratedAt": "2026-12-21T09:43:27.573Z",
+  "explainer": "Import finished. Added 1, refreshed 32, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 33.",
+  "feedGeneratedAt": "2026-12-22T09:35:13.990Z",
   "imported": [
     {
-      "id": "auto_nd6gu4",
-      "name": "instagram.com https://www.instagram.com › maaygo_",
-      "link": "https://www.bing.com/ck/a?!&&p=3116af6ae17bbd950e3ad0903755190e9d95984c2ee68e26e19334c6d8d72610JmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=3284a8ae-bfa4-619f-25e1-b098beb060d0&u=a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9tYWF5Z29fLw&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 52,
-      "sourceTrust": "review"
-    },
-    {
-      "id": "auto_1bi3v1m",
-      "name": "instagram.com https://platform.instagram.com › en_US › embeds.js",
-      "link": "https://www.bing.com/ck/a?!&&p=20a3cfab890c5027809bcb1dfe2f965318714247df93b00b8750ea9dfdbf3c9fJmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=3284a8ae-bfa4-619f-25e1-b098beb060d0&u=a1aHR0cHM6Ly9wbGF0Zm9ybS5pbnN0YWdyYW0uY29tL2VuX1VTL2VtYmVkcy5qcy8&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 52,
-      "sourceTrust": "review"
-    },
-    {
-      "id": "auto_1qvmn7y",
-      "name": "instagram.com https://www.instagram.com › static › images › ico › favicon.ico",
-      "link": "https://www.bing.com/ck/a?!&&p=d42d3ed32efdc4677e0cca5c9c937ef80a60024f1ca542b65fd81dd7d5c1fae4JmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=3284a8ae-bfa4-619f-25e1-b098beb060d0&u=a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9zdGF0aWMvaW1hZ2VzL2ljby9mYXZpY29uLmljby8zNmIzZWUyZDkxZWQuaWNv&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 52,
-      "sourceTrust": "review"
-    },
-    {
-      "id": "auto_nzlkm1",
-      "name": "whatsapp.com https://web.whatsapp.com",
-      "link": "https://www.bing.com/ck/a?!&&p=65c17e8b821ed391ed230f0259244ae8597383f0108dc0bd5faa8cdcebc44d65JmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=20a2e027-f4bd-6269-0563-f811f566633f&u=a1aHR0cHM6Ly93ZWIud2hhdHNhcHAuY29tLw&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 44,
-      "sourceTrust": "review"
-    },
-    {
-      "id": "auto_1xqozon",
-      "name": "**Andhra Pradesh** — Wikipédia",
-      "link": "https://www.bing.com/ck/a?!&&p=f427ebaab029f98c766f2e4816d095c38843476e6c331edc4d61c9e79a15d9caJmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=3495dc57-2b23-646d-0ee6-c4612abb65dd&u=a1aHR0cHM6Ly9mci53aWtpcGVkaWEub3JnL3dpa2kvQW5kaHJhX1ByYWRlc2g&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 42,
-      "sourceTrust": "review"
-    },
-    {
-      "id": "auto_1cd44li",
-      "name": "カフェ レ ジュ グルニエ on Instagram • Photos and Videos",
-      "link": "https://www.bing.com/ck/a?!&&p=7f86437432924c93118bd45faf1d156f6283b5cfe291d2bee004bf6cc881c664JmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=03477b0b-9b36-65c0-0237-633d9aa364dc&u=a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9leHBsb3JlL2xvY2F0aW9ucy84NjE4NjM1L2thZmUtcmUtanUtZ3VydW5pZS8&ntb=1",
-      "status": "draft",
-      "sourcePack": "all",
-      "aiConfidence": 42,
-      "sourceTrust": "review"
-    },
-    {
-      "id": "auto_1pyvh4z",
-      "name": "MarcusUniverse/SpliceGirl_RVC · Hugging Face",
-      "link": "https://www.bing.com/ck/a?!&&p=5360fd8cb66c3ecc38b39ef74b6ab927ea78760a58ce5a7a8c0e608490fe1de4JmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=323f432d-49ea-6d92-2a05-5b1b48156c26&u=a1aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9NYXJjdXNVbml2ZXJzZS9TcGxpY2VHaXJsX1JWQw&ntb=1",
+      "id": "auto_kb35ho",
+      "name": "Mackinac Island Town Crier (samedi 8 septembre 2012) - Mackinac …",
+      "link": "https://www.bing.com/ck/a?!&&p=dc354e7622f70c96d9b191df49b0a0b867d6e0ccc99bd42df352d9977069b750JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=02c8215c-0894-623e-178b-396b09966310&u=a1aHR0cHM6Ly93d3cubmV3c3BhcGVycy5jb20vbmV3c3BhZ2UvMTIyNzM4MjUwMy8_bG9jYWxlPWZyLUNBJm1zb2NraWQ9MDJjODIxNWMwODk0NjIzZTE3OGIzOTZiMDk5NjYzMTA&ntb=1",
       "status": "draft",
       "sourcePack": "all",
       "aiConfidence": 42,
@@ -221,44 +167,84 @@
       "aiConfidence": 56
     },
     {
-      "id": "auto_xjwimt",
-      "name": "Federal **Student** Aid",
-      "link": "https://www.bing.com/ck/a?!&&p=b4baf9674afc83777e976503fe1fb59316dc796f855b403fd22706f0de70732aJmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=3432b846-2e78-699a-32e7-a0702fe0684a&u=a1aHR0cHM6Ly9zdHVkZW50YWlkLmdvdi8&ntb=1",
+      "id": "auto_j5kpbq",
+      "name": "**MINORITY** Definition & Meaning - **Merriam-Webster**",
+      "link": "https://www.bing.com/ck/a?!&&p=44a2f02838ac5fe7db8595e8bd53f366b77ed255773606c9c828f5d4c4fe93d5JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=3cc00a07-1010-6471-044d-12301115656c&u=a1aHR0cHM6Ly93d3cubWVycmlhbS13ZWJzdGVyLmNvbS9kaWN0aW9uYXJ5L21pbm9yaXR5&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_12dxzsv",
+      "name": "**Andhra Pradesh** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=c964dafe49274bc89f8fc3f14b056bb36281b61b02a228b011a7d84209967cc4JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=21780ca9-b89e-6098-2a0f-149eb9ba610b&u=a1aHR0cHM6Ly9lbi5tLndpa2lwZWRpYS5vcmcvd2lraS9BbmRocmFfUHJhZGVzaA&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 42
     },
     {
-      "id": "auto_1r08dzp",
-      "name": "**Engineering** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=de10a1faba12f0cd96ff2e2c7aad2b1a5656f37176a2c87641abdaccdefff270JmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=224e8b3c-d597-68aa-372c-930ad44c69fd&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvRW5naW5lZXJpbmc&ntb=1",
+      "id": "auto_pxn9gp",
+      "name": "**Telangana** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=d5a7d6ad7f5ee03b8f6ea63037c21a46b51a8f51edcc90f6fb0b22ee3ff3d380JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=325fa187-f2d2-69f5-1301-b9b0f3ac68dc&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvVGVsYW5nYW5h&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1lwoa31",
+      "name": "**South Carolina** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=0f1747f992df0fb13e781003d7e43a5b09e2c3e3b3465dd67a8b9a691c45118aJmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=07cc270e-33f5-69a4-304b-3f3932aa680f&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvU291dGhfQ2Fyb2xpbmE&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1a9dgai",
+      "name": "**Girl** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=505f4c1ca8db951bff67bb6a7b1d028f5f7819db99767173e412d26afeaf5df3JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=3eaf6c8f-dbf4-6ec6-3d23-74b8daf16f16&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvR2lybA&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 42
     },
     {
       "id": "auto_c9zox",
-      "name": "ttps://www.bing.com/search?q=Andhra%20Pradesh%20Jnanabhumi%20scholarship%20students%20scholarship%20official%20trusted%2",
+      "name": "=Buddy4Study%20Vidyasaarathi%20Foundation%20For%20Excellence%20scholarships%20India%20scholarship%20official%20trusted%2",
       "link": "https://www.bing.com/?FORM=Z9FD1",
       "status": "draft",
       "reason": "same_url_already_exists",
-      "aiConfidence": 42
+      "aiConfidence": 34
+    },
+    {
+      "id": "auto_187pawd",
+      "name": "Image 1: Push Pin Icon",
+      "link": "https://r.bing.com/rp/NbA_o5_JH0GEi8eQ-UOtARHo4pE.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 34
+    },
+    {
+      "id": "auto_aavhxx",
+      "name": "Image 2: Filled Push Pin Icon",
+      "link": "https://r.bing.com/rp/Dl3Mgy5b8mZk0rO25YbvLM3bp7Q.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 34
     },
     {
       "id": "auto_1xfm6n7",
-      "name": "ents%20scholarship%20official%20trusted%20India&toHttps=1&redig=CC353582822848D3BF674BBFC307D857) Search by image Create",
+      "name": "o5_JH0GEi8eQ-UOtARHo4pE.svg)![Image 2: Filled Push Pin Icon](https://r.bing.com/rp/Dl3Mgy5b8mZk0rO25YbvLM3bp7Q.svg) [Rew",
       "link": "http://localhost/c204bf19f78776c25e5ce1a602bee57e",
       "status": "draft",
       "reason": "same_url_already_exists",
-      "aiConfidence": 42
+      "aiConfidence": 34
     },
     {
       "id": "auto_8jf0oi",
       "name": "AI Mode",
-      "link": "https://www.bing.com/copilotsearch?q=Andhra+Pradesh+Jnanabhumi+scholarship+students+scholarship+official+trusted+India&FORM=CSSCOP",
+      "link": "https://www.bing.com/copilotsearch?q=Buddy4Study+Vidyasaarathi+Foundation+For+Excellence+scholarships+India+scholarship+official+trusted+India&FORM=CSSCOP",
       "status": "draft",
       "reason": "same_name_already_exists",
-      "aiConfidence": 42
+      "aiConfidence": 34
     },
     {
       "id": "auto_1kbff5d",
@@ -266,103 +252,39 @@
       "link": "https://www.bing.com/?scope=web&FORM=HDRSC1",
       "status": "draft",
       "reason": "same_name_already_exists",
-      "aiConfidence": 42
+      "aiConfidence": 34
     },
     {
       "id": "auto_18u2g7k",
       "name": "Web",
-      "link": "https://www.bing.com/ck/a?!&&p=163e2c00923e49f2cd22cb18cbdc779e9e4debd74285b6cba56ff49ca97509dbJmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=3495dc57-2b23-646d-0ee6-c4612abb65dd&u=a1L3NlYXJjaD9xPUFuZGhyYStQcmFkZXNoK0puYW5hYmh1bWkrc2Nob2xhcnNoaXArc3R1ZGVudHMrc2Nob2xhcnNoaXArb2ZmaWNpYWwrdHJ1c3RlZCtJbmRpYSZ3ZWJzY3A9MSZGT1JNPUhEUldTQw&ntb=1",
+      "link": "https://www.bing.com/ck/a?!&&p=7ea0a33d32c9c53c545d411bea79264c2451612c6f6b2ef4b23b57ea6e8fd650JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=38b796ee-e622-6ef7-06fb-8ed9e7206f4a&u=a1L3NlYXJjaD9xPUJ1ZGR5NFN0dWR5K1ZpZHlhc2FhcmF0aGkrRm91bmRhdGlvbitGb3IrRXhjZWxsZW5jZStzY2hvbGFyc2hpcHMrSW5kaWErc2Nob2xhcnNoaXArb2ZmaWNpYWwrdHJ1c3RlZCtJbmRpYSZ3ZWJzY3A9MSZGT1JNPUhEUldTQw&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
-      "aiConfidence": 42
+      "aiConfidence": 34
+    },
+    {
+      "id": "auto_1uc0we",
+      "name": "Some results have been removed",
+      "link": "https://www.bing.com/ck/a?!&&p=2cffe904aaa41c59a45086f8eea6fe5afc2ac884b960bde74cdccbfbb95de47eJmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=38b796ee-e622-6ef7-06fb-8ed9e7206f4a&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9NjE3MzUw&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 34
     },
     {
       "id": "auto_dk6lb5",
       "name": "Privacy",
-      "link": "https://www.bing.com/ck/a?!&&p=be6c283cb80df2043bdb243294a396f11d6111a0fc24ec32e4c2238c6656c09dJmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=3495dc57-2b23-646d-0ee6-c4612abb65dd&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+      "link": "https://www.bing.com/ck/a?!&&p=41ffa79b74792a78071a693595707782a6df0d5a3baae624bc433586847570d7JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=38b796ee-e622-6ef7-06fb-8ed9e7206f4a&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
-      "aiConfidence": 42
+      "aiConfidence": 34
     },
     {
       "id": "auto_la5j1z",
       "name": "Terms",
-      "link": "https://www.bing.com/ck/a?!&&p=825ea071f08aeca34e247dd1ee4b9ee356ce20ab5e9c50fb2eb7a82f603a4dc4JmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=3495dc57-2b23-646d-0ee6-c4612abb65dd&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
+      "link": "https://www.bing.com/ck/a?!&&p=a030af0e0a1774fe397bb5b51fea4cc0bb83bf567fa10e6d7089d79ea29ebd31JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=38b796ee-e622-6ef7-06fb-8ed9e7206f4a&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_8jf0oi",
-      "name": "AI Mode",
-      "link": "https://www.bing.com/copilotsearch?q=Telangana+ePASS+scholarship+students+scholarship+official+trusted+India&FORM=CSSCOP",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_18u2g7k",
-      "name": "Web",
-      "link": "https://www.bing.com/ck/a?!&&p=09740c68136508e7255da2b8656534ba34a2e954f1e96bfb8b6c25b94e6c3a2dJmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=03477b0b-9b36-65c0-0237-633d9aa364dc&u=a1L3NlYXJjaD9xPVRlbGFuZ2FuYStlUEFTUytzY2hvbGFyc2hpcCtzdHVkZW50cytzY2hvbGFyc2hpcCtvZmZpY2lhbCt0cnVzdGVkK0luZGlhJndlYnNjcD0xJkZPUk09SERSV1ND&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_dk6lb5",
-      "name": "Privacy",
-      "link": "https://www.bing.com/ck/a?!&&p=50f512adbc70dbc5086cb068d68ff884b9ef7e15e9e88007ae15ffb8323c006fJmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=03477b0b-9b36-65c0-0237-633d9aa364dc&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_la5j1z",
-      "name": "Terms",
-      "link": "https://www.bing.com/ck/a?!&&p=7564b32a73a82bae5219163ed7101a7ae23d2fb092ebe3bfb018672dbc0e248fJmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=03477b0b-9b36-65c0-0237-633d9aa364dc&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_8jf0oi",
-      "name": "AI Mode",
-      "link": "https://www.bing.com/copilotsearch?q=SC+ST+OBC+post+matric+scholarship+students+India+scholarship+official+trusted+India&FORM=CSSCOP",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_18u2g7k",
-      "name": "Web",
-      "link": "https://www.bing.com/ck/a?!&&p=722645499e2652ad7635ac3ca89699cd22d1b2e0d89072e46a36ad77529d1ef6JmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=1d7e1c30-9814-66b4-309e-040699db676d&u=a1L3NlYXJjaD9xPVNDK1NUK09CQytwb3N0K21hdHJpYytzY2hvbGFyc2hpcCtzdHVkZW50cytJbmRpYStzY2hvbGFyc2hpcCtvZmZpY2lhbCt0cnVzdGVkK0luZGlhJndlYnNjcD0xJkZPUk09SERSV1ND&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_ai3n9y",
-      "name": "Read more",
-      "link": "https://www.bing.com/ck/a?!&&p=8fb55ffdcd610d71446ec16ae2cbfd8018572c58911b90cbe1103be03146c0c0JmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=1d7e1c30-9814-66b4-309e-040699db676d&u=a1aHR0cHM6Ly9kaXNjb3ZlcnNvdXRoY2Fyb2xpbmEuY29tLw&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_dk6lb5",
-      "name": "Privacy",
-      "link": "https://www.bing.com/ck/a?!&&p=d7260ed7cbfd63ca6f7130790cc0c2875e8fc92aa2953a019a26d2d0045535b8JmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=1d7e1c30-9814-66b4-309e-040699db676d&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
-    },
-    {
-      "id": "auto_la5j1z",
-      "name": "Terms",
-      "link": "https://www.bing.com/ck/a?!&&p=48458393eab1f6d7149a775ad1f029b430ea987f5b42fdaaca54dd3fd0660ae9JmltdHM9MTc5NzgxMTIwMA&ptn=3&ver=2&hsh=4&fclid=1d7e1c30-9814-66b4-309e-040699db676d&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 42
+      "aiConfidence": 34
     }
   ],
   "skippedRecords": [],
