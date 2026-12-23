@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-22T09:35:46.599Z",
+  "generatedAt": "2026-12-23T09:09:10.301Z",
   "mode": "import",
   "importMode": "auto_active",
   "sourcePack": "all",
   "sourcePackLabel": "All Packs",
   "collection": "scholarships",
-  "added": 1,
-  "updated": 32,
+  "added": 2,
+  "updated": 23,
   "skipped": 0,
   "failed": 0,
   "activeCandidates": 0,
-  "draftCandidates": 33,
+  "draftCandidates": 25,
   "autoPublishThreshold": 85,
   "secretStatus": {
     "firebaseServiceAccount": "present",
     "firebaseProjectId": "using-service-account-project"
   },
-  "explainer": "Import finished. Added 1, refreshed 32, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 33.",
-  "feedGeneratedAt": "2026-12-22T09:35:13.990Z",
+  "explainer": "Import finished. Added 2, refreshed 23, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 25.",
+  "feedGeneratedAt": "2026-12-23T09:08:45.140Z",
   "imported": [
     {
-      "id": "auto_kb35ho",
-      "name": "Mackinac Island Town Crier (samedi 8 septembre 2012) - Mackinac …",
-      "link": "https://www.bing.com/ck/a?!&&p=dc354e7622f70c96d9b191df49b0a0b867d6e0ccc99bd42df352d9977069b750JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=02c8215c-0894-623e-178b-396b09966310&u=a1aHR0cHM6Ly93d3cubmV3c3BhcGVycy5jb20vbmV3c3BhZ2UvMTIyNzM4MjUwMy8_bG9jYWxlPWZyLUNBJm1zb2NraWQ9MDJjODIxNWMwODk0NjIzZTE3OGIzOTZiMDk5NjYzMTA&ntb=1",
+      "id": "auto_ofd7k2",
+      "name": "**Retailers mourn passing of Wai** Tang - Inside Retail Australia",
+      "link": "https://www.bing.com/ck/a?!&&p=f87a5902686d550b3094f783ce5a0cd1ac961c2f1763d7c34b893abd764818e6JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=19a71c54-337a-6e9f-1924-046c32bd6f19&u=a1aHR0cHM6Ly9pbnNpZGVyZXRhaWwuY29tLmF1L25ld3MvcmV0YWlsZXJzLW1vdXJuLXBhc3Npbmctb2Ytd2FpLXRhbmctMjAyMDAy&ntb=1",
       "status": "draft",
       "sourcePack": "all",
       "aiConfidence": 42,
+      "sourceTrust": "review"
+    },
+    {
+      "id": "auto_9cod6f",
+      "name": "Stock Images, Photos, Vectors, Video, and Music | Shutterstock",
+      "link": "https://www.bing.com/ck/a?!&&p=204e87f58d5b5583bfc4f102a2e3f53a377d33cedae2fa46a9cd5b9053971e3cJmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=16308a6c-7313-6f06-31f5-925472626ee0&u=a1aHR0cHM6Ly93d3cuc2h1dHRlcnN0b2NrLmNvbS8_bXNvY2tpZD0xNjMwOGE2YzczMTM2ZjA2MzFmNTkyNTQ3MjYyNmVlMA&ntb=1",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 34,
       "sourceTrust": "review"
     }
   ],
@@ -167,33 +176,41 @@
       "aiConfidence": 56
     },
     {
-      "id": "auto_j5kpbq",
-      "name": "**MINORITY** Definition & Meaning - **Merriam-Webster**",
-      "link": "https://www.bing.com/ck/a?!&&p=44a2f02838ac5fe7db8595e8bd53f366b77ed255773606c9c828f5d4c4fe93d5JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=3cc00a07-1010-6471-044d-12301115656c&u=a1aHR0cHM6Ly93d3cubWVycmlhbS13ZWJzdGVyLmNvbS9kaWN0aW9uYXJ5L21pbm9yaXR5&ntb=1",
+      "id": "auto_14fgt6u",
+      "name": "Home | Federal **Student** Aid",
+      "link": "https://www.bing.com/ck/a?!&&p=9ef8d73e8dc4ca99e63912cd0b2a817a596a14678f92938e618e11680b408df3JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=3c54df4c-a5bc-6633-2b4a-c774a41867d3&u=a1aHR0cHM6Ly9zdHVkZW50YWlkLmdvdi8&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 52
     },
     {
-      "id": "auto_12dxzsv",
-      "name": "**Andhra Pradesh** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=c964dafe49274bc89f8fc3f14b056bb36281b61b02a228b011a7d84209967cc4JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=21780ca9-b89e-6098-2a0f-149eb9ba610b&u=a1aHR0cHM6Ly9lbi5tLndpa2lwZWRpYS5vcmcvd2lraS9BbmRocmFfUHJhZGVzaA&ntb=1",
+      "id": "auto_1r08dzp",
+      "name": "**Engineering** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=4228eff8c1cb711be2afcd5a457df85c962226a51fad32b8f94ae7a0b7bd5741JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=3260ac30-a8ec-6940-2848-b408a94868a3&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvRW5naW5lZXJpbmc&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
-      "aiConfidence": 42
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_j5kpbq",
+      "name": "**MINORITY** Definition & Meaning - **Merriam-Webster**",
+      "link": "https://www.bing.com/ck/a?!&&p=2e70fde7657c977cc83c856250862709ac2471886de76a2e765fe3bf73d5a186JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=2c6b645b-f36a-6f2f-29ca-7c63f21c6e90&u=a1aHR0cHM6Ly93d3cubWVycmlhbS13ZWJzdGVyLmNvbS9kaWN0aW9uYXJ5L21pbm9yaXR5&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
     },
     {
       "id": "auto_pxn9gp",
       "name": "**Telangana** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=d5a7d6ad7f5ee03b8f6ea63037c21a46b51a8f51edcc90f6fb0b22ee3ff3d380JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=325fa187-f2d2-69f5-1301-b9b0f3ac68dc&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvVGVsYW5nYW5h&ntb=1",
+      "link": "https://www.bing.com/ck/a?!&&p=061c9e587030e8e7d835af66c04284adc6de80d1293bd0932de53f95151a6dd6JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=2019ba7f-57b9-6b28-3054-a24756e56a08&u=a1aHR0cHM6Ly9lbi5tLndpa2lwZWRpYS5vcmcvd2lraS9UZWxhbmdhbmE&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 42
     },
     {
-      "id": "auto_1lwoa31",
-      "name": "**South Carolina** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=0f1747f992df0fb13e781003d7e43a5b09e2c3e3b3465dd67a8b9a691c45118aJmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=07cc270e-33f5-69a4-304b-3f3932aa680f&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvU291dGhfQ2Fyb2xpbmE&ntb=1",
+      "id": "auto_13xvyn5",
+      "name": "**SC**.GOV - Home | **South Carolina**",
+      "link": "https://www.bing.com/ck/a?!&&p=eac8963e9295ef9a02bb204943c1a662e1ebc0f6952cca3a187a21e438ca05e0JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=0e8dd4e7-ee96-682f-055d-ccdfef166931&u=a1aHR0cHM6Ly9zYy5nb3Yv&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 42
@@ -201,90 +218,10 @@
     {
       "id": "auto_1a9dgai",
       "name": "**Girl** - **Wikipedia**",
-      "link": "https://www.bing.com/ck/a?!&&p=505f4c1ca8db951bff67bb6a7b1d028f5f7819db99767173e412d26afeaf5df3JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=3eaf6c8f-dbf4-6ec6-3d23-74b8daf16f16&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvR2lybA&ntb=1",
+      "link": "https://www.bing.com/ck/a?!&&p=4ef0aa24213cbd4330e1a6dcfe3c586427b9905cc7738560d6e109c050b47e47JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=0345d15b-09c0-66aa-2b79-c963089367fc&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvR2lybA&ntb=1",
       "status": "draft",
       "reason": "same_name_already_exists",
       "aiConfidence": 42
-    },
-    {
-      "id": "auto_c9zox",
-      "name": "=Buddy4Study%20Vidyasaarathi%20Foundation%20For%20Excellence%20scholarships%20India%20scholarship%20official%20trusted%2",
-      "link": "https://www.bing.com/?FORM=Z9FD1",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 34
-    },
-    {
-      "id": "auto_187pawd",
-      "name": "Image 1: Push Pin Icon",
-      "link": "https://r.bing.com/rp/NbA_o5_JH0GEi8eQ-UOtARHo4pE.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 34
-    },
-    {
-      "id": "auto_aavhxx",
-      "name": "Image 2: Filled Push Pin Icon",
-      "link": "https://r.bing.com/rp/Dl3Mgy5b8mZk0rO25YbvLM3bp7Q.svg",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 34
-    },
-    {
-      "id": "auto_1xfm6n7",
-      "name": "o5_JH0GEi8eQ-UOtARHo4pE.svg)![Image 2: Filled Push Pin Icon](https://r.bing.com/rp/Dl3Mgy5b8mZk0rO25YbvLM3bp7Q.svg) [Rew",
-      "link": "http://localhost/c204bf19f78776c25e5ce1a602bee57e",
-      "status": "draft",
-      "reason": "same_url_already_exists",
-      "aiConfidence": 34
-    },
-    {
-      "id": "auto_8jf0oi",
-      "name": "AI Mode",
-      "link": "https://www.bing.com/copilotsearch?q=Buddy4Study+Vidyasaarathi+Foundation+For+Excellence+scholarships+India+scholarship+official+trusted+India&FORM=CSSCOP",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 34
-    },
-    {
-      "id": "auto_1kbff5d",
-      "name": "All",
-      "link": "https://www.bing.com/?scope=web&FORM=HDRSC1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 34
-    },
-    {
-      "id": "auto_18u2g7k",
-      "name": "Web",
-      "link": "https://www.bing.com/ck/a?!&&p=7ea0a33d32c9c53c545d411bea79264c2451612c6f6b2ef4b23b57ea6e8fd650JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=38b796ee-e622-6ef7-06fb-8ed9e7206f4a&u=a1L3NlYXJjaD9xPUJ1ZGR5NFN0dWR5K1ZpZHlhc2FhcmF0aGkrRm91bmRhdGlvbitGb3IrRXhjZWxsZW5jZStzY2hvbGFyc2hpcHMrSW5kaWErc2Nob2xhcnNoaXArb2ZmaWNpYWwrdHJ1c3RlZCtJbmRpYSZ3ZWJzY3A9MSZGT1JNPUhEUldTQw&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 34
-    },
-    {
-      "id": "auto_1uc0we",
-      "name": "Some results have been removed",
-      "link": "https://www.bing.com/ck/a?!&&p=2cffe904aaa41c59a45086f8eea6fe5afc2ac884b960bde74cdccbfbb95de47eJmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=38b796ee-e622-6ef7-06fb-8ed9e7206f4a&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9NjE3MzUw&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 34
-    },
-    {
-      "id": "auto_dk6lb5",
-      "name": "Privacy",
-      "link": "https://www.bing.com/ck/a?!&&p=41ffa79b74792a78071a693595707782a6df0d5a3baae624bc433586847570d7JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=38b796ee-e622-6ef7-06fb-8ed9e7206f4a&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 34
-    },
-    {
-      "id": "auto_la5j1z",
-      "name": "Terms",
-      "link": "https://www.bing.com/ck/a?!&&p=a030af0e0a1774fe397bb5b51fea4cc0bb83bf567fa10e6d7089d79ea29ebd31JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=38b796ee-e622-6ef7-06fb-8ed9e7206f4a&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
-      "status": "draft",
-      "reason": "same_name_already_exists",
-      "aiConfidence": 34
     }
   ],
   "skippedRecords": [],
