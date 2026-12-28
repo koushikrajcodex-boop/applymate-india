@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T10:37:05.098Z",
-  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T12:05:51.837Z",
+  "date": "2026-12-28",
   "mode": "auto-check-and-write",
   "firestore": {
     "enabled": true,
@@ -15,31 +15,31 @@
       "source": "National Scholarship Portal",
       "found": 18,
       "errors": 0,
-      "ms": 6326
+      "ms": 5479
     },
     {
       "source": "AICTE Official Site",
       "found": 1,
       "errors": 1,
-      "ms": 833
+      "ms": 816
     },
     {
       "source": "AP Jnanabhumi",
       "found": 1,
       "errors": 1,
-      "ms": 997
+      "ms": 10014
     },
     {
       "source": "Telangana ePASS",
       "found": 1,
       "errors": 1,
-      "ms": 469
+      "ms": 318
     },
     {
       "source": "UGC Official Site",
       "found": 5,
       "errors": 0,
-      "ms": 8056
+      "ms": 9109
     }
   ],
   "totals": {
@@ -416,7 +416,7 @@
       "sourceName": "UGC Official Site",
       "sourceUrl": "https://www.ugc.gov.in/Home/student_Corner",
       "state": "andhra-pradesh",
-      "deadlineDate": "2026-12-27",
+      "deadlineDate": "2026-12-28",
       "decision": "skipDuplicate",
       "confidence": 100,
       "issues": [
@@ -431,7 +431,7 @@
       "sourceName": "UGC Official Site",
       "sourceUrl": "https://www.ugc.gov.in/Home/student_Corner",
       "state": "andhra-pradesh",
-      "deadlineDate": "2026-12-27",
+      "deadlineDate": "2026-12-28",
       "decision": "skipDuplicate",
       "confidence": 100,
       "issues": [
@@ -446,7 +446,7 @@
       "sourceName": "UGC Official Site",
       "sourceUrl": "https://scholarship.canarabank.bank.in/",
       "state": "andhra-pradesh",
-      "deadlineDate": "2026-12-27",
+      "deadlineDate": "2026-12-28",
       "decision": "review",
       "confidence": 78,
       "issues": [
