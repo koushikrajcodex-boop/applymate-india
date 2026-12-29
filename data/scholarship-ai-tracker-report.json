@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-28T10:30:07.895Z",
+  "generatedAt": "2026-12-29T10:09:04.383Z",
   "mode": "tracker",
   "collection": "scholarships",
-  "checked": 969,
+  "checked": 975,
   "active": 46,
   "promoted": 0,
   "expired": 0,
-  "needsReview": 969,
+  "needsReview": 975,
   "failed": 0,
   "autoPromoteDrafts": true,
   "autoPublishThreshold": 85,
-  "explainer": "AI tracker checked 969 scholarship record(s), promoted 0, expired 0, flagged 969 for review, failed 0.",
+  "explainer": "AI tracker checked 975 scholarship record(s), promoted 0, expired 0, flagged 975 for review, failed 0.",
   "actions": [
     {
       "id": "03dA3PVA7PjzR7cuqcRT",
@@ -943,6 +943,16 @@
       "deadlineDate": "2099-12-31"
     },
     {
+      "id": "auto_13akrj7",
+      "name": "erment for Master's and Ph.D. support. * **Study-abroad options (ST):** Review the . * **Private/aggregated listings (us",
+      "action": "flag",
+      "statusBefore": "draft",
+      "statusAfter": "draft",
+      "reason": "missing trusted source URL/source name; missing real deadline date; AI confidence below 85%",
+      "aiConfidence": 52,
+      "deadlineDate": "2099-12-31"
+    },
+    {
       "id": "auto_13czdd1",
       "name": "Image 52",
       "action": "flag",
@@ -1000,16 +1010,6 @@
       "statusAfter": "draft",
       "reason": "missing trusted source URL/source name; missing real deadline date; AI confidence below 85%",
       "aiConfidence": 52,
-      "deadlineDate": "2099-12-31"
-    },
-    {
-      "id": "auto_13mdhry",
-      "name": "Corporate and Institutional Banking | **Standard Chartered**",
-      "action": "flag",
-      "statusBefore": "draft",
-      "statusAfter": "draft",
-      "reason": "missing trusted source URL/source name; missing real deadline date; AI confidence below 85%",
-      "aiConfidence": 42,
       "deadlineDate": "2099-12-31"
     }
   ],

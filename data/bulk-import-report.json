@@ -1,24 +1,79 @@
 {
-  "generatedAt": "2026-12-28T10:25:59.189Z",
+  "generatedAt": "2026-12-29T10:03:47.586Z",
   "mode": "import",
   "importMode": "auto_active",
   "sourcePack": "all",
   "sourcePackLabel": "All Packs",
   "collection": "scholarships",
-  "added": 0,
-  "updated": 17,
+  "added": 6,
+  "updated": 38,
   "skipped": 0,
   "failed": 0,
   "activeCandidates": 0,
-  "draftCandidates": 17,
+  "draftCandidates": 44,
   "autoPublishThreshold": 85,
   "secretStatus": {
     "firebaseServiceAccount": "present",
     "firebaseProjectId": "using-service-account-project"
   },
-  "explainer": "Import finished. Added 0, refreshed 17, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 17.",
-  "feedGeneratedAt": "2026-12-28T10:25:49.343Z",
-  "imported": [],
+  "explainer": "Import finished. Added 6, refreshed 38, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 44.",
+  "feedGeneratedAt": "2026-12-29T10:02:35.211Z",
+  "imported": [
+    {
+      "id": "auto_13akrj7",
+      "name": "erment for Master's and Ph.D. support. * **Study-abroad options (ST):** Review the . * **Private/aggregated listings (us",
+      "link": "https://www.google.com/goto?url=CAES6gEBxCJF1yYrpCwsV8pofoZ8rOBfVJgkueTFzKDcpmq--F4cZAxLK5gbUdytnnshZgJLEzuuCLL9YrgoknXdJ98KOlJ9le7gOVAK0rmWfDJRyoX-HVcLAH7U7vGgZJr9185zHKP2T6okAno9nfVQRpez2wGtxCXpROljpGem6V-xQYcOcHJnsMr_gyzwfSq5MvHg0K5ksaIiSzS5J3r9G6BJp6gZHiwsyODEF1ZrgVQkHjs8qRXquAoumKvZTif4SZuit3sfXoEa-akkfs_3mes9LI0jZI7VyCON6Bsf-r7YFJsJVPxP1DvHHO4",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 52,
+      "sourceTrust": "review"
+    },
+    {
+      "id": "auto_qvimpp",
+      "name": "**minority** | Wex | US Law | LII / Legal Information Institute",
+      "link": "https://www.bing.com/ck/a?!&&p=6aed6092380c64db7119e432d22e75393138623200638ee76a3203e72a0c5fb6JmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=1089fbb3-98ec-65cc-31c6-e38d99f66412&u=a1aHR0cHM6Ly93d3cubGF3LmNvcm5lbGwuZWR1L3dleC9taW5vcml0eQ&ntb=1",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 52,
+      "sourceTrust": "review"
+    },
+    {
+      "id": "auto_vermnx",
+      "name": "l Scholarship Portal **(NSP)**, myScheme , and your respective union ministry portals—since state-level welfare departme",
+      "link": "https://www.google.com/goto?url=CAESZQHEIkXXyUvbDkQMuO-xYyPOw6U7Qk87UX5qT1Ik9fmUZev9W6qxidc1w-mZ9I3PpCbkiMoTMNaPjJI0AR9ICrPkyaE0-bD_S2svw9AMxeLMc7m5yaf1rJxS6i3YmCJznIu2xBBc",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 42,
+      "sourceTrust": "review"
+    },
+    {
+      "id": "auto_1ovcybl",
+      "name": "SC & OBC ... Dec 20, 2025 — (a) to (c): The Ministry of Social Justice and Empowerment (MoSJE) implements the Centrally",
+      "link": "http://localhost/7d9ff0969d1e13d05e34e20ad72bb55e",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 42,
+      "sourceTrust": "review"
+    },
+    {
+      "id": "auto_7vyqz4",
+      "name": "BC Students Dec 22, 2021 — \\## Post-Matric Scholarship & Pre-Matric Scholarship Scheme Out of the schemes mentioned abov",
+      "link": "http://localhost/d4b0248849f729a1df4ce13692e9cb89",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 42,
+      "sourceTrust": "review"
+    },
+    {
+      "id": "auto_1c88x1u",
+      "name": "**How to Add Text** to a **Cell** With a Formula in **Excel**",
+      "link": "https://www.bing.com/ck/a?!&&p=3c2a649c6b97e2e121964347c4f7360dd1021238ab3538af8b19eacf21064ff8JmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=2fafc282-7f6a-65d5-3f5b-dabc7e756415&u=a1aHR0cHM6Ly93d3cuaG93dG9nZWVrLmNvbS84NTc2MTIvYWRkLXRleHQtdG8tYS1jZWxsLXdpdGgtYS1mb3JtdWxhLWluLWV4Y2VsLw&ntb=1",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 34,
+      "sourceTrust": "review"
+    }
+  ],
   "updatedRecords": [
     {
       "id": "FP3ZGiBR81mtoXNttDEy",
@@ -155,6 +210,174 @@
       "status": "draft",
       "reason": "same_url_already_exists",
       "aiConfidence": 56
+    },
+    {
+      "id": "auto_8jf0oi",
+      "name": "AI Mode",
+      "link": "https://www.bing.com/copilotsearch?q=minority+scholarship+students+India+scheme+apply+scholarship+official+trusted+India&FORM=CSSCOP",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_wzjenc",
+      "name": "Images",
+      "link": "https://www.bing.com/ck/a?!&&p=b9b994cf27b12e65d6baacf6ffb6496d82667582de05e4ca34793f560442816cJmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=1089fbb3-98ec-65cc-31c6-e38d99f66412&u=a1L2ltYWdlcy9zZWFyY2g_cT1taW5vcml0eStzY2hvbGFyc2hpcCtzdHVkZW50cytJbmRpYStzY2hlbWUrYXBwbHkrc2Nob2xhcnNoaXArb2ZmaWNpYWwrdHJ1c3RlZCtJbmRpYSZGT1JNPUhEUlNDMg&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_dk6lb5",
+      "name": "Privacy",
+      "link": "https://www.bing.com/ck/a?!&&p=334a5597e1d08dc033a679fbef6662afd8b845f429755f5cda69ffcd0d709feeJmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=1089fbb3-98ec-65cc-31c6-e38d99f66412&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_la5j1z",
+      "name": "Terms",
+      "link": "https://www.bing.com/ck/a?!&&p=69759b7cb1884cf4db24716cbf75a6a67c2e8f94a90e2ecacfac399afebc6df6JmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=1089fbb3-98ec-65cc-31c6-e38d99f66412&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_ru9y17",
+      "name": "**Student** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=2655e6dd5c786b75dea2e081de57dcaaa95cccda6b521d012379c5e721fc1c70JmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=28b9655b-018e-692a-13f9-7d6500ca68f0&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvU3R1ZGVudA&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_c9zox",
+      "name": "India%20AICTE%20corporate%20foundation%20scholarship%20official%20trusted%20India&toHttps=1&redig=3E690D387491476892F1B9",
+      "link": "https://www.bing.com/?FORM=Z9FD1",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1xfm6n7",
+      "name": "0trusted%20India&toHttps=1&redig=3E690D387491476892F1B933B14F4DD8&rdr=1&rdrig=73D8DE8EF4FE451AB8AB8C1E359EA7C8) [Rewards",
+      "link": "http://localhost/c204bf19f78776c25e5ce1a602bee57e",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1kbff5d",
+      "name": "All",
+      "link": "https://www.bing.com/?scope=web&FORM=HDRSC1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_8jf0oi",
+      "name": "AI Mode",
+      "link": "https://www.bing.com/copilotsearch?q=engineering+student+scholarship+India+AICTE+corporate+foundation+scholarship+official+trusted+India&FORM=CSSCOP",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_wzjenc",
+      "name": "Images",
+      "link": "https://www.bing.com/ck/a?!&&p=9d4f84bdc2590d242eaa681a0dc09e12bd7da48a9ffafad352fe439631a183a6JmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=121a11b5-b623-6703-3564-098bb7df662d&u=a1L2ltYWdlcy9zZWFyY2g_cT1lbmdpbmVlcmluZytzdHVkZW50K3NjaG9sYXJzaGlwK0luZGlhK0FJQ1RFK2NvcnBvcmF0ZStmb3VuZGF0aW9uK3NjaG9sYXJzaGlwK29mZmljaWFsK3RydXN0ZWQrSW5kaWEmRk9STT1IRFJTQzI&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1uc0we",
+      "name": "Some results have been removed",
+      "link": "https://www.bing.com/ck/a?!&&p=35095a432be2920e16c79ea1a5ed8d22ec39b90050410c460ce9ce0890ac40b8JmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=121a11b5-b623-6703-3564-098bb7df662d&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9NjE3MzUw&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_dk6lb5",
+      "name": "Privacy",
+      "link": "https://www.bing.com/ck/a?!&&p=0ca3eb75078073385a252550d3e0b4665eefcacb026105b4140afc313d381be0JmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=121a11b5-b623-6703-3564-098bb7df662d&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_la5j1z",
+      "name": "Terms",
+      "link": "https://www.bing.com/ck/a?!&&p=63e22392b2e3ce7ef826b24b04b6b479e6bc587881a556fb72461281a59f49e8JmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=121a11b5-b623-6703-3564-098bb7df662d&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_12dxzsv",
+      "name": "**Andhra Pradesh** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=11614f3d8b840a94b7f685aedecd443cfbe791699c40a3491d6aedda4a9dea2fJmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=376e09b1-d94a-6cc8-2180-118fd8ea6d7a&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQW5kaHJhX1ByYWRlc2g&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_8jf0oi",
+      "name": "AI Mode",
+      "link": "https://www.bing.com/copilotsearch?q=Telangana+ePASS+scholarship+students+scholarship+official+trusted+India&FORM=CSSCOP",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_wzjenc",
+      "name": "Images",
+      "link": "https://www.bing.com/ck/a?!&&p=559f80493f3aad52f924a79f9d233b4fe4a0bb7928df5096cdf2820bd7875d97JmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=096a0bf2-b84d-6603-2ce0-13ccb9dd6776&u=a1L2ltYWdlcy9zZWFyY2g_cT1UZWxhbmdhbmErZVBBU1Mrc2Nob2xhcnNoaXArc3R1ZGVudHMrc2Nob2xhcnNoaXArb2ZmaWNpYWwrdHJ1c3RlZCtJbmRpYSZGT1JNPUhEUlNDMg&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1uc0we",
+      "name": "Some results have been removed",
+      "link": "https://www.bing.com/ck/a?!&&p=d52c51783c597bb09c66b4596ca66349350159828bc8f57e00f003d198b6e1baJmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=096a0bf2-b84d-6603-2ce0-13ccb9dd6776&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9NjE3MzUw&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_dk6lb5",
+      "name": "Privacy",
+      "link": "https://www.bing.com/ck/a?!&&p=2601d66f0e098234d475e57df275eeec2543d6d536fe25f01080e303041370cbJmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=096a0bf2-b84d-6603-2ce0-13ccb9dd6776&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_la5j1z",
+      "name": "Terms",
+      "link": "https://www.bing.com/ck/a?!&&p=e14150b279fd9eb5c78f7b44260d504decd5779469ca39328b8eb1bb5a9a5808JmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=096a0bf2-b84d-6603-2ce0-13ccb9dd6776&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1uylfjb",
+      "name": "Learn more",
+      "link": "https://support.google.com/websearch?p=ai_overviews",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1a9dgai",
+      "name": "**Girl** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=f5e31312fd83782e9dd84a3d3b9471ea921eeb93c9c777a97ae31c74df0ec79dJmltdHM9MTc5ODUwMjQwMA&ptn=3&ver=2&hsh=4&fclid=17a8811e-e1f8-68b2-2540-9920e07469fd&u=a1aHR0cHM6Ly9lbi5tLndpa2lwZWRpYS5vcmcvd2lraS9HaXJs&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
     }
   ],
   "skippedRecords": [],
