@@ -1,24 +1,61 @@
 {
-  "generatedAt": "2026-12-31T09:53:00.068Z",
+  "generatedAt": "2027-01-01T10:17:10.919Z",
   "mode": "import",
   "importMode": "auto_active",
   "sourcePack": "all",
   "sourcePackLabel": "All Packs",
   "collection": "scholarships",
-  "added": 0,
-  "updated": 17,
+  "added": 4,
+  "updated": 44,
   "skipped": 0,
   "failed": 0,
   "activeCandidates": 0,
-  "draftCandidates": 17,
+  "draftCandidates": 48,
   "autoPublishThreshold": 85,
   "secretStatus": {
     "firebaseServiceAccount": "present",
     "firebaseProjectId": "using-service-account-project"
   },
-  "explainer": "Import finished. Added 0, refreshed 17, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 17.",
-  "feedGeneratedAt": "2026-12-31T09:52:49.824Z",
-  "imported": [],
+  "explainer": "Import finished. Added 4, refreshed 44, skipped 0, failed 0. Auto-active candidates: 0; review drafts: 48.",
+  "feedGeneratedAt": "2027-01-01T10:16:28.095Z",
+  "imported": [
+    {
+      "id": "auto_1h7c8hn",
+      "name": "University of **Washington** College of **Engineering**",
+      "link": "https://www.bing.com/ck/a?!&&p=d7eb349464385755cb6e366d171a06a617ec380385c1302f65204d439e730cafJmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=3d7f717b-3483-68f7-2eb0-693a35ca69b3&u=a1aHR0cHM6Ly93d3cuZW5nci53YXNoaW5ndG9uLmVkdS8&ntb=1",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 42,
+      "sourceTrust": "review"
+    },
+    {
+      "id": "auto_fpug9p",
+      "name": "Languages - Quora",
+      "link": "https://www.bing.com/ck/a?!&&p=f8ad6b498c7b0150e258d7c86c7d1b112e7ef00394567b5f05beaa0556ef8d4fJmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=18664568-11d5-620b-076f-5d2910d96306&u=a1aHR0cHM6Ly93d3cucXVvcmEuY29tL2Fib3V0L2xhbmd1YWdlcw&ntb=1",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 42,
+      "sourceTrust": "review"
+    },
+    {
+      "id": "auto_m56bex",
+      "name": "**Telangana** - Simple English **Wikipedia**, the free encyclopedia",
+      "link": "https://www.bing.com/ck/a?!&&p=291bb2c1ad0c5502109deb24a95ed6ff71e01088b4b1a13fd53050b2f29487e9JmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=19225049-412b-6ca3-3096-4808400c6d0d&u=a1aHR0cHM6Ly9zaW1wbGUubS53aWtpcGVkaWEub3JnL3dpa2kvVGVsYW5nYW5h&ntb=1",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 42,
+      "sourceTrust": "review"
+    },
+    {
+      "id": "auto_185ff6y",
+      "name": "Latest News, Breaking News Today - Entertainment, Cricket, Business ...",
+      "link": "https://www.bing.com/ck/a?!&&p=49a915c24dd6cf4cbf0b621d68890326d40c87081f74dd681d2f90853b0c3aabJmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=30618971-ff46-6676-111c-9130fe076790&u=a1aHR0cHM6Ly93d3cuaW5kaWF0b2RheS5pbi8&ntb=1",
+      "status": "draft",
+      "sourcePack": "all",
+      "aiConfidence": 34,
+      "sourceTrust": "review"
+    }
+  ],
   "updatedRecords": [
     {
       "id": "FP3ZGiBR81mtoXNttDEy",
@@ -155,6 +192,222 @@
       "status": "draft",
       "reason": "same_url_already_exists",
       "aiConfidence": 56
+    },
+    {
+      "id": "auto_1j21ybu",
+      "name": "Image 7: Drop an image here",
+      "link": "https://r.bing.com/rp/UusW4P7f5q9mXctgEuZhyIziufA.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_1b5oeld",
+      "name": "Image 8: Drop an image here",
+      "link": "https://r.bing.com/rp/4A9D07RlW6M7gPmPQQydX3khDJc.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_1lwf3wj",
+      "name": "Image 9",
+      "link": "https://r.bing.com/rp/OHA5u4HW70mLbGkOE41WRDXcYTY.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_1c8fj3k",
+      "name": "Image 10: paste image link to search",
+      "link": "https://r.bing.com/rp/UzLAW1Q1WOatPD4L3XbeKD9b0Lg.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_j5kpbq",
+      "name": "**MINORITY** Definition & Meaning - **Merriam-Webster**",
+      "link": "https://www.bing.com/ck/a?!&&p=4efdac202e25ab4357e8b06be2a40884bb64f6a9f312cd7c4ed1e6d6ce86a341JmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=38be9144-5836-65f9-3aee-890559ec64c7&u=a1aHR0cHM6Ly93d3cubWVycmlhbS13ZWJzdGVyLmNvbS9kaWN0aW9uYXJ5L21pbm9yaXR5&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 52
+    },
+    {
+      "id": "auto_xjwimt",
+      "name": "Federal **Student** Aid",
+      "link": "https://www.bing.com/ck/a?!&&p=209e074381e35859b13651eb0cd908f69abcdd7211649288b337e3909067e279JmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=1be937e1-221b-65ec-31a3-2fa02352642e&u=a1aHR0cHM6Ly9zdHVkZW50YWlkLmdvdi8&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_c9zox",
+      "name": "ttps://www.bing.com/search?q=Andhra%20Pradesh%20Jnanabhumi%20scholarship%20students%20scholarship%20official%20trusted%2",
+      "link": "https://www.bing.com/?FORM=Z9FD1",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1xfm6n7",
+      "name": "%20scholarship%20students%20scholarship%20official%20trusted%20India&toHttps=1&redig=D4E6B60F794F4DB990964111B920B98B) [",
+      "link": "http://localhost/c204bf19f78776c25e5ce1a602bee57e",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_8jf0oi",
+      "name": "AI Mode",
+      "link": "https://www.bing.com/copilotsearch?q=Andhra+Pradesh+Jnanabhumi+scholarship+students+scholarship+official+trusted+India&FORM=CSSCOP",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1kbff5d",
+      "name": "All",
+      "link": "https://www.bing.com/?scope=web&FORM=HDRSC1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_18u2g7k",
+      "name": "Web",
+      "link": "https://www.bing.com/ck/a?!&&p=a8fc6255e7911a9af1b26ad2c9ac97e3b5be3e6a69b68018f4a51acffb20dbcaJmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=18664568-11d5-620b-076f-5d2910d96306&u=a1L3NlYXJjaD9xPUFuZGhyYStQcmFkZXNoK0puYW5hYmh1bWkrc2Nob2xhcnNoaXArc3R1ZGVudHMrc2Nob2xhcnNoaXArb2ZmaWNpYWwrdHJ1c3RlZCtJbmRpYSZ3ZWJzY3A9MSZGT1JNPUhEUldTQw&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_dk6lb5",
+      "name": "Privacy",
+      "link": "https://www.bing.com/ck/a?!&&p=fd4d38ec8892a0ab022432b8bfef5a4c3afe7e77cdea11b9c8ca1428ddab154aJmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=18664568-11d5-620b-076f-5d2910d96306&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_la5j1z",
+      "name": "Terms",
+      "link": "https://www.bing.com/ck/a?!&&p=0938718af424fb31bad51f4ef81cf63d17cab775b2716b79671d11fb60f0db59JmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=18664568-11d5-620b-076f-5d2910d96306&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_187h6st",
+      "name": "Image 4: Close",
+      "link": "https://r.bing.com/rp/fdVZU4ttbw8NDRm6H3I5BW3_vCo.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1iq8b3c",
+      "name": "Image 5: Close",
+      "link": "https://r.bing.com/rp/4L4QdyjTv0HYE2Ig2ol9eYoqxg8.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1x5mknk",
+      "name": "Image 6",
+      "link": "https://r.bing.com/rp/Fsa_OI0AplCnVoXGca8ALOo0S0s.svg",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_oncxxh",
+      "name": "%20scholarship%20students%20scholarship%20official%20trusted%20India&toHttps=1&redig=C08016B1927F49E88820CF0837F97D28) T",
+      "link": "https://www.bing.com/images",
+      "status": "draft",
+      "reason": "same_url_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_8jf0oi",
+      "name": "AI Mode",
+      "link": "https://www.bing.com/copilotsearch?q=Telangana+ePASS+scholarship+students+scholarship+official+trusted+India&FORM=CSSCOP",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_18u2g7k",
+      "name": "Web",
+      "link": "https://www.bing.com/ck/a?!&&p=bb7dd67f7b983f18a4f2ec5cf7cdd708a47df080c5120bb9f6a17c6259861866JmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=19225049-412b-6ca3-3096-4808400c6d0d&u=a1L3NlYXJjaD9xPVRlbGFuZ2FuYStlUEFTUytzY2hvbGFyc2hpcCtzdHVkZW50cytzY2hvbGFyc2hpcCtvZmZpY2lhbCt0cnVzdGVkK0luZGlhJndlYnNjcD0xJkZPUk09SERSV1ND&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_dk6lb5",
+      "name": "Privacy",
+      "link": "https://www.bing.com/ck/a?!&&p=6ce8b158635b048507aba0a8c0a5ee613a18490a7549d79c159000337d5336a1JmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=19225049-412b-6ca3-3096-4808400c6d0d&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_la5j1z",
+      "name": "Terms",
+      "link": "https://www.bing.com/ck/a?!&&p=ea6ff3eb612ee9e18e6b4fc181d8a55226147042cae15c5c4f757a8e01bd9b31JmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=19225049-412b-6ca3-3096-4808400c6d0d&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_8jf0oi",
+      "name": "AI Mode",
+      "link": "https://www.bing.com/copilotsearch?q=SC+ST+OBC+post+matric+scholarship+students+India+scholarship+official+trusted+India&FORM=CSSCOP",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_18u2g7k",
+      "name": "Web",
+      "link": "https://www.bing.com/ck/a?!&&p=e0b580cda6ed8e4aae98bdbb0287d70bafbdea15c5beb2e4f98be8856408c29dJmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=3ac0a4ff-2dd8-6768-33a7-bcbe2c00667c&u=a1L3NlYXJjaD9xPVNDK1NUK09CQytwb3N0K21hdHJpYytzY2hvbGFyc2hpcCtzdHVkZW50cytJbmRpYStzY2hvbGFyc2hpcCtvZmZpY2lhbCt0cnVzdGVkK0luZGlhJndlYnNjcD0xJkZPUk09SERSV1ND&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1uc0we",
+      "name": "Some results have been removed",
+      "link": "https://www.bing.com/ck/a?!&&p=f3367d6c67dc8dac4e3023d87f9277a0358442ec02b831082ca7485837c59f3bJmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=3ac0a4ff-2dd8-6768-33a7-bcbe2c00667c&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9NjE3MzUw&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_dk6lb5",
+      "name": "Privacy",
+      "link": "https://www.bing.com/ck/a?!&&p=c27900a3aaa52622a9d4e99b2c30e6fa638af020020e75bd2a1e7d3f6bb18557JmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=3ac0a4ff-2dd8-6768-33a7-bcbe2c00667c&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_la5j1z",
+      "name": "Terms",
+      "link": "https://www.bing.com/ck/a?!&&p=e2b517f6d7fa5ee90a79117822b8e96b65268358e82fb8029ef7adcda97e2120JmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=3ac0a4ff-2dd8-6768-33a7-bcbe2c00667c&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
+    },
+    {
+      "id": "auto_1a9dgai",
+      "name": "**Girl** - **Wikipedia**",
+      "link": "https://www.bing.com/ck/a?!&&p=1bda02a383d2bb476baa0e009871ad991e3d3f77a26b183326c1f4a222801eceJmltdHM9MTc5ODc2MTYwMA&ptn=3&ver=2&hsh=4&fclid=330c3cec-7628-613f-04bc-24ad772360cd&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvR2lybA&ntb=1",
+      "status": "draft",
+      "reason": "same_name_already_exists",
+      "aiConfidence": 42
     }
   ],
   "skippedRecords": [],
